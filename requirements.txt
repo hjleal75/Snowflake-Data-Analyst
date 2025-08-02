@@ -1,0 +1,32 @@
+# Core dependencies
+faker
+pandas
+
+# LangGraph and AI/ML
+langgraph
+langchain-groq
+langchain
+
+# Web framework and API
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# Frontend
+streamlit
+
+# Database
+snowflake-connector-python
+
+# Data visualization
+plotly
+matplotlib
+seaborn
+
+# Utilities
+python-dotenv
+requests
+numpy
+PyYAML
+pyarrow<19.0.0

@@ -1,0 +1,901 @@
+CLIENT_ID,PORTFOLIO_ID,HOLDING_ID,AS_OF_DATE,TICKER,ASSET_NAME,SECTOR,REGION,ASSET_CLASS,UNITS,MARKET_VALUE,COST_BASIS
+C001,P001,7c0cbd06-af6d-4723-a729-e9f42fa5648f,2020-01-31,NVDA,Krueger-Jennings,Technology,Europe,Bond,32.13,15154.29,12881.15
+C001,P001,a985ef86-483d-4a11-8e8f-b31a4e4ba76a,2020-01-31,GOOGL,Duncan-Stein,Healthcare,Asia,Equity,37.91,9008.91,7657.58
+C001,P001,708a08bb-5516-47e1-af28-64431945b702,2020-01-31,AMZN,"Mendez, Delacruz and House",Finance,Europe,ETF,76.64,27076.77,23015.26
+C001,P001,2d0ae1bb-a694-465e-8fda-dca07bdec4ff,2020-02-29,GOOGL,Thompson PLC,Healthcare,Europe,ETF,97.87,16692.4,14188.54
+C001,P001,25c9af73-85a3-4789-9eee-2d743c791948,2020-02-29,MSFT,Mitchell-Mcmillan,Finance,Europe,Bond,34.38,13914.8,11827.58
+C001,P001,fe70e6a3-f1ab-4def-87a7-daf42fca0d9e,2020-02-29,AMZN,Obrien LLC,Technology,Europe,Bond,80.53,21047.67,17890.52
+C001,P001,11f2a9aa-ce25-460e-856c-c6c0552f837b,2020-03-31,NVDA,"Greer, Mccoy and Pruitt",Finance,Asia,Equity,45.97,7639.59,6493.65
+C001,P001,79809485-dd62-4ffa-97f3-e71ad6c57a91,2020-03-31,GOOGL,Harris Inc,Finance,Europe,Equity,30.19,13677.33,11625.73
+C001,P001,fca6cf19-bcaa-44ce-8775-50f50fc6deb0,2020-03-31,NVDA,"Herring, Rivera and Martinez",Healthcare,Europe,ETF,86.53,33572.42,28536.55
+C001,P001,4fb293ee-2662-4a1e-89f6-4ce4931a2577,2020-04-30,AAPL,"Gillespie, Mccoy and Bowman",Healthcare,Asia,ETF,44.99,15855.83,13477.46
+C001,P001,24833101-f274-4b12-95a2-f97f2c9ed1c8,2020-04-30,MSFT,"Escobar, Jones and Zavala",Finance,North America,Equity,43.98,13841.96,11765.67
+C001,P001,1cd8f791-61b4-48a2-91d8-70a9dfde7611,2020-04-30,AMZN,Hayes Group,Technology,Asia,Equity,22.98,8083.9,6871.31
+C001,P001,8810a407-6aa0-4de0-90be-6a87924cc887,2020-05-31,MSFT,"Faulkner, Taylor and Patel",Healthcare,Europe,ETF,22.81,10573.2,8987.22
+C001,P001,0547a802-4134-4e68-9d1c-235a3f92a100,2020-05-31,NVDA,Anderson-Perez,Finance,North America,ETF,80.13,31667.83,26917.66
+C001,P001,a3c5b0a5-be1a-44c9-a697-727629c53f5f,2020-05-31,GOOGL,"Pham, Erickson and Chapman",Finance,Asia,Equity,11.07,4564.54,3879.86
+C001,P001,79cd0d88-ef40-4691-882c-38b17960cf19,2020-06-30,AAPL,"Koch, Anderson and Reyes",Healthcare,Asia,ETF,83.65,16349.5,13897.07
+C001,P001,7a317408-bfbb-479b-8893-cf72a43fadaf,2020-06-30,AAPL,Wolfe-Patterson,Finance,Asia,Equity,78.06,38965.49,33120.67
+C001,P001,1051c5a7-90e3-4378-b283-cc7cac00a2e2,2020-06-30,NVDA,Martinez LLC,Technology,North America,ETF,21.9,4459.53,3790.6
+C001,P001,cdf55a9e-3400-47e7-84ad-344c745e660f,2020-07-31,NVDA,Chapman-Smith,Finance,North America,Bond,56.29,27986.88,23788.85
+C001,P001,babd1153-305b-4b1d-a6c9-7832e6330868,2020-07-31,MSFT,Leon-Hayes,Healthcare,Europe,ETF,89.82,38911.36,33074.65
+C001,P001,372a9947-347e-4594-bdf0-24a0f3bb7d7d,2020-07-31,MSFT,Horton-Lyons,Technology,Asia,Bond,90.44,43883.9,37301.32
+C001,P001,9dc0410a-0967-417d-8515-c3ab767b6d54,2020-08-31,AMZN,"Thompson, Noble and Graham",Technology,Europe,Bond,26.8,9389.94,7981.45
+C001,P001,67d63a36-1010-4937-bc79-36966c522735,2020-08-31,MSFT,Baker-Moore,Finance,Asia,Bond,20.05,5439.7,4623.75
+C001,P001,c4785e43-4844-467a-ad56-ef1656176eeb,2020-08-31,NVDA,"Harper, Galvan and Horton",Healthcare,Europe,Equity,98.6,43271.87,36781.09
+C001,P001,364d763e-2f25-40a5-93f2-cf1f2b1d1a27,2020-09-30,GOOGL,Ross PLC,Finance,North America,ETF,98.11,31798.64,27028.84
+C001,P001,82ba1a49-5a83-4fd9-aa74-8252b6c15a1d,2020-09-30,AMZN,Mitchell Group,Healthcare,Europe,Bond,68.55,29060.02,24701.01
+C001,P001,c85a2e48-6556-4b77-8455-779676bb3f77,2020-09-30,AAPL,Avery-Sullivan,Technology,Europe,Equity,49.24,20648.7,17551.39
+C001,P001,4236b72a-63c2-4e7c-a006-76770a431b01,2020-10-31,AAPL,Johnson Group,Finance,Europe,ETF,77.69,35700.06,30345.05
+C001,P001,2247412a-a9a5-4bc2-8a8e-fec4b8c15fd8,2020-10-31,AAPL,"Melton, White and Mack",Technology,Europe,ETF,89.28,10307.5,8761.38
+C001,P001,fc962f01-4123-4423-a0a0-79d0d7fe5e3a,2020-10-31,MSFT,"Woodward, Cruz and Lee",Technology,North America,Bond,96.39,11617.86,9875.18
+C001,P001,928886e1-5aa3-452e-8dfb-7b835f063870,2020-11-30,AAPL,Johnson-Gray,Technology,North America,Equity,50.5,17108.21,14541.98
+C001,P001,b4a3826b-3ea1-42ca-992c-a3f262a60b9e,2020-11-30,GOOGL,Morales and Sons,Finance,Europe,Bond,85.62,10562.93,8978.49
+C001,P001,b3b28204-bcc8-4822-b974-bef19388ae9a,2020-11-30,AMZN,Wright-Mckee,Technology,Asia,ETF,19.11,8428.07,7163.86
+C001,P001,fe73a29e-78c2-4615-aea8-45e64cba5c84,2020-12-31,GOOGL,Valentine LLC,Technology,North America,Equity,80.52,28837.61,24511.97
+C001,P001,a53ccd45-0621-4f6f-8243-8b7820b75daf,2020-12-31,MSFT,Wolf and Sons,Healthcare,Asia,ETF,12.18,3417.62,2904.98
+C001,P001,ac3514b1-6d5b-4a2a-97ad-ba67684239d5,2020-12-31,AMZN,Hoffman Inc,Healthcare,Asia,ETF,25.35,8259.41,7020.5
+C001,P001,bcc5fab8-c9ec-49f3-a2fc-db9fb449048d,2021-01-31,AAPL,"Peterson, Johnston and Jones",Healthcare,North America,Bond,74.16,19917.8,16930.13
+C001,P001,9c34777a-3a75-4ba5-b0dc-cc8fa07c1122,2021-01-31,NVDA,Bender and Sons,Technology,Asia,Bond,64.34,8759.48,7445.56
+C001,P001,35c2ec48-6281-44b5-a022-79a4bf3d5abb,2021-01-31,MSFT,"Willis, Scott and Yang",Healthcare,Asia,ETF,74.5,26013.07,22111.11
+C001,P001,5e12eabd-1101-4e43-b43a-dfba8bf27f94,2021-02-28,AAPL,Sanders PLC,Finance,Asia,Equity,55.01,10821.4,9198.19
+C001,P001,298afabe-a35b-4e1e-87c0-c1553a9be49d,2021-02-28,AMZN,Prince Ltd,Healthcare,Asia,Bond,58.94,17212.57,14630.68
+C001,P001,849c6943-49e2-44dc-8b00-5f17cb1c43c5,2021-02-28,AAPL,Lewis-Porter,Healthcare,Europe,Equity,44.05,18252.19,15514.36
+C001,P001,defdc834-53e0-4e3a-9ee5-cf7ff925327b,2021-03-31,NVDA,"Johnson, Ryan and Anderson",Technology,North America,Equity,15.07,5944.88,5053.15
+C001,P001,50d434ec-eee3-4bec-9b32-87129b4317d6,2021-03-31,MSFT,Campbell LLC,Technology,Asia,Bond,43.17,13986.12,11888.2
+C001,P001,16f4c6b7-e774-4c23-8661-ec99e9604918,2021-03-31,NVDA,Hernandez LLC,Healthcare,North America,ETF,88.81,39166.37,33291.42
+C001,P001,e1265b42-9f31-467c-8a81-e18ace486bab,2021-04-30,AMZN,Barajas and Sons,Healthcare,North America,Equity,36.72,16502.17,14026.85
+C001,P001,464e9e70-183c-4d93-8723-605a24e1f54a,2021-04-30,AAPL,"Joseph, Thompson and Riley",Healthcare,Asia,Equity,81.27,16966.76,14421.75
+C001,P001,02d322cd-7c84-43e2-8914-054df4585684,2021-04-30,GOOGL,Boyle Ltd,Technology,Asia,Equity,50.34,12883.66,10951.11
+C001,P001,e6af7693-1898-4aeb-a847-cc1874dfe6f3,2021-05-31,AAPL,"Jenkins, Jones and Sampson",Healthcare,Europe,ETF,88.52,15238.07,12952.36
+C001,P001,44bff78a-a5fe-4c85-a7de-3f8f8caf4d3c,2021-05-31,MSFT,Greene-Mcdonald,Technology,North America,ETF,91.63,37336.85,31736.32
+C001,P001,c8079222-c849-4d77-b092-778d04b4be26,2021-05-31,NVDA,"Gomez, Smith and Fowler",Finance,North America,Bond,77.96,23360.65,19856.56
+C001,P001,04719b4b-94cd-4bb7-be20-5f81d8b82a2a,2021-06-30,AMZN,Ruiz-Ward,Technology,Asia,Equity,57.72,16120.33,13702.28
+C001,P001,4c98abfd-9695-4226-a320-55a54aff246a,2021-06-30,AAPL,Mueller and Sons,Healthcare,North America,ETF,42.8,8969.48,7624.05
+C001,P001,ba9aa3ca-6b49-4128-a44a-d6fa350b3478,2021-06-30,AMZN,Lam-Moody,Finance,Asia,Equity,11.06,3838.85,3263.02
+C001,P001,4dccfa69-360a-4984-bf1a-88d942871fde,2021-07-31,MSFT,"Bradley, Graves and Spence",Technology,North America,Equity,25.77,6102.67,5187.27
+C001,P001,804763a7-4a97-4dd6-82f0-6b0c0233da10,2021-07-31,AAPL,Cain-Hill,Technology,North America,Equity,78.52,31261.66,26572.41
+C001,P001,85345bdf-84c5-41e2-9d8b-338569c4591a,2021-07-31,AMZN,Coleman LLC,Technology,North America,Equity,89.77,26452.77,22484.85
+C001,P001,fc7f477e-61ef-460e-8dc2-8b25c446be44,2021-08-31,NVDA,"Clark, Johnson and Franklin",Technology,Asia,ETF,13.65,6454.22,5486.08
+C001,P001,762cd116-a1ed-4c66-a952-8e13fad0dbe6,2021-08-31,NVDA,Patterson PLC,Finance,North America,Bond,15.06,7021.72,5968.46
+C001,P001,8d8340fb-66cc-47c2-b491-b169a1dd6aa6,2021-08-31,NVDA,"Walton, Garcia and Norris",Finance,North America,Bond,65.66,19501.53,16576.3
+C001,P001,656b9ffa-ca9e-4936-a312-df5d68c632ec,2021-09-30,AAPL,"Hernandez, Kent and Fisher",Technology,Europe,ETF,15.17,4086.63,3473.63
+C001,P001,5b831fc9-ee83-4096-8631-5d403ca0096a,2021-09-30,GOOGL,Yang Ltd,Healthcare,North America,Equity,77.5,7991.78,6793.02
+C001,P001,00feb169-a1ba-4634-8e76-b719304cc826,2021-09-30,AMZN,Morris Group,Healthcare,Europe,Equity,80.22,8606.95,7315.91
+C001,P001,152bbe56-c302-4425-97bf-64078df4e98b,2021-10-31,GOOGL,"Smith, Nelson and Camacho",Finance,Asia,ETF,29.29,10287.82,8744.64
+C001,P001,33ea2f92-b93c-4faf-af9d-c3c8125972c9,2021-10-31,MSFT,"Cole, Rios and Alvarez",Finance,Europe,Bond,38.96,11403.78,9693.21
+C001,P001,ef45d225-5712-4908-951c-1669fc8ecc62,2021-10-31,MSFT,Richard and Sons,Healthcare,North America,Bond,54.74,16477.93,14006.24
+C001,P001,4921c2cc-08e7-4988-99f5-0b0e32d42c3c,2021-11-30,GOOGL,Hampton-Russell,Technology,North America,Equity,36.05,8397.78,7138.11
+C001,P001,3c60a348-aa84-4d9b-a99a-f26cf999bfb7,2021-11-30,GOOGL,Taylor-Watkins,Finance,Asia,Bond,85.14,15429.31,13114.91
+C001,P001,c684f42e-8010-49e2-bbab-0330bd69ac1a,2021-11-30,GOOGL,Lewis-Andersen,Healthcare,North America,Equity,34.13,8730.2,7420.67
+C001,P001,2e4cae36-13f0-43d5-929d-56f32a47ec18,2021-12-31,GOOGL,Carter Group,Healthcare,Asia,Equity,19.74,8295.22,7050.94
+C001,P001,41590257-c3ba-4d2e-a1c1-267a3cf90505,2021-12-31,NVDA,Grant-Lewis,Technology,North America,Equity,79.06,23213.01,19731.06
+C001,P001,86f34e1d-d4f5-444f-8585-553d524f94c6,2021-12-31,NVDA,Walker Ltd,Healthcare,Europe,ETF,96.09,23784.36,20216.7
+C001,P001,44cee99c-dc1d-46c4-8525-aedbbe06c310,2022-01-31,AMZN,Dixon-Adams,Technology,Asia,Bond,61.5,30049.58,25542.14
+C001,P001,3a836d99-7778-4944-b336-5c26ec72e688,2022-01-31,AAPL,Campbell-Padilla,Technology,Europe,ETF,32.86,4728.18,4018.95
+C001,P001,634df618-fda7-49b0-99d0-d9d5eb896a93,2022-01-31,AMZN,Delgado-Hanna,Technology,Europe,ETF,23.82,10703.97,9098.38
+C001,P001,5c6e63b2-8ab2-4862-9d86-5ab34f9a2238,2022-02-28,MSFT,Wagner-Reyes,Technology,North America,ETF,22.07,8733.53,7423.5
+C001,P001,5230fdfd-ae0e-446b-aeaa-9c577d8a9742,2022-02-28,AAPL,"Cruz, Proctor and Young",Healthcare,Europe,Equity,98.41,30446.73,25879.72
+C001,P001,1206e985-e300-43b0-96fd-a2aab7afdfa0,2022-02-28,NVDA,Graham-Barry,Technology,Europe,ETF,22.73,4593.28,3904.29
+C001,P001,2c224219-15a3-4356-b56a-8dea219fd920,2022-03-31,NVDA,Odonnell-Fox,Finance,Asia,Equity,43.75,12624.03,10730.42
+C001,P001,96047911-51ed-4c16-ab77-f4bfde153f2c,2022-03-31,AMZN,Lawson-Miller,Technology,Asia,Equity,83.11,22075.26,18763.97
+C001,P001,ea7ebc33-456b-45ca-90be-64dcb563d9f6,2022-03-31,AMZN,Pollard-Ramirez,Healthcare,Asia,Equity,66.36,6840.24,5814.2
+C001,P001,43355399-fa02-4124-beff-a68d225ff529,2022-04-30,AMZN,Nelson LLC,Technology,Europe,Equity,99.21,46865.96,39836.07
+C001,P001,382afaec-aa87-4ade-917e-c08316bb18d1,2022-04-30,AAPL,Gonzalez-Carter,Finance,Europe,ETF,87.91,20916.36,17778.91
+C001,P001,88d2c404-f5ad-4d7e-ab7a-78973c41f7a0,2022-04-30,NVDA,Nelson-Brooks,Healthcare,Europe,Equity,47.2,9266.38,7876.42
+C001,P001,9dc48cb0-d9df-44f7-80a7-eea70e3467be,2022-05-31,MSFT,Peters-Butler,Technology,Europe,ETF,95.25,46706.67,39700.67
+C001,P001,4a6ab389-2fca-4e2f-aeaf-9085b6855ddb,2022-05-31,AMZN,Fowler-Fox,Technology,North America,Bond,91.45,13362.19,11357.86
+C001,P001,8162d05a-6b05-4fdc-a246-e241683a5e96,2022-05-31,NVDA,Harris-Guerra,Technology,North America,Bond,53.16,26547.72,22565.56
+C001,P001,de92b39d-8131-431d-a58d-eadc8848ef9b,2022-06-30,GOOGL,Garcia-Johnson,Healthcare,Asia,Bond,89.69,14668.14,12467.92
+C001,P001,9397a0a5-9daa-42be-a4bf-d369eb08a81a,2022-06-30,MSFT,Parker-Schmitt,Finance,Asia,Bond,97.78,21907.65,18621.5
+C001,P001,111d925f-6a4b-438a-b9d0-b8e77bfe3da3,2022-06-30,AAPL,Rios-Weeks,Finance,Europe,ETF,31.83,11704.77,9949.06
+C001,P001,d27f26ca-5e47-4811-a2c2-453b61c511b3,2022-07-31,NVDA,Oneill and Sons,Finance,Europe,Equity,66.19,29402.22,24991.88
+C001,P001,2fdcdc34-d001-41b1-bbfe-f4c5b6b59f0b,2022-07-31,AAPL,"Lawrence, Gonzalez and Rose",Technology,Asia,Bond,16.12,7688.88,6535.55
+C001,P001,83128ad2-4be2-4e94-a971-f4204bdaad20,2022-07-31,AMZN,Johnson-Valdez,Finance,Asia,Bond,64.83,21295.77,18101.41
+C001,P001,1d949a32-d896-4070-811c-9fc75df3f333,2022-08-31,MSFT,"Wang, Blanchard and Mcmahon",Technology,North America,Bond,34.92,9343.04,7941.58
+C001,P001,d07644a5-31c8-4429-b71a-0800779ca8f5,2022-08-31,AMZN,"Maldonado, Powers and Miller",Healthcare,North America,Equity,87.8,26298.36,22353.61
+C001,P001,9829a6f6-14ff-4e26-a3ff-5f81144e51f1,2022-08-31,AAPL,Ward Group,Technology,North America,Bond,81.34,15763.81,13399.24
+C001,P001,fbf2d9e6-02ad-4b78-bd9d-5997cb1b1c9a,2022-09-30,GOOGL,Bruce-Duffy,Technology,North America,ETF,21.56,3056.72,2598.21
+C001,P001,67be10be-32bf-4106-b4b9-82350fbccae3,2022-09-30,MSFT,Casey-Hall,Technology,Europe,Bond,16.99,6206.87,5275.84
+C001,P001,7601438c-f88c-4b79-a5ac-877bf2ac65ed,2022-09-30,AMZN,Stewart Ltd,Technology,Asia,Equity,89.29,38048.28,32341.04
+C001,P001,7fda081e-d9b3-449c-9442-8d79c09c1b14,2022-10-31,GOOGL,Walker LLC,Finance,North America,Bond,17.94,2120.84,1802.71
+C001,P001,7e3048aa-8756-417e-8f1e-482d0ce3e9e3,2022-10-31,AMZN,"Larson, Brown and Phillips",Technology,Asia,ETF,91.66,25939.29,22048.39
+C001,P001,2063c6f2-37ef-4d22-bfce-8c379d3bc466,2022-10-31,GOOGL,"Brown, Roberts and White",Finance,Asia,Equity,75.27,33410.32,28398.77
+C001,P001,d61e457f-c0d1-4e77-ba9b-73f8b537c974,2022-11-30,GOOGL,Rush-Mckenzie,Finance,North America,ETF,49.07,18383.48,15625.96
+C001,P001,448caf89-e5e9-4473-9364-c49f3318078c,2022-11-30,AMZN,Collins-Taylor,Technology,Europe,ETF,52.27,13367.37,11362.26
+C001,P001,8e91fe50-4df7-4255-ae6a-1c98a0c7e3c0,2022-11-30,GOOGL,"Davis, Campos and Johnson",Finance,Asia,Bond,78.77,33717.21,28659.62
+C001,P001,b0b60355-be9f-41d9-87d3-b474a409c710,2022-12-31,NVDA,Obrien and Sons,Healthcare,Asia,Bond,40.34,10122.06,8603.75
+C001,P001,135e50f2-5c12-4ee8-8890-96d44b8f66a0,2022-12-31,AMZN,Haas Ltd,Technology,North America,Equity,82.46,25597.62,21757.97
+C001,P001,0ffad714-c83d-440c-9fdf-f2b20ed2f7d5,2022-12-31,AAPL,Myers-Yoder,Healthcare,Europe,ETF,30.91,5183.85,4406.27
+C001,P001,8e4b8931-fa9e-4d86-802e-a7acd33198cb,2023-01-31,MSFT,Moreno-Murillo,Technology,Asia,Bond,32.63,9917.71,8430.05
+C001,P001,ed191df7-be38-415f-b962-c648dd74a0bd,2023-01-31,AAPL,"Reeves, Watkins and Williams",Healthcare,North America,ETF,79.48,35420.17,30107.14
+C001,P001,08114dee-99b7-4a45-b452-9289c301ab6a,2023-01-31,AAPL,"Ayers, Ward and Martin",Finance,Asia,Bond,58.48,13713.6,11656.56
+C001,P001,5bf0bb85-129d-4e9d-abbe-6cc033d72f77,2023-02-28,AMZN,West Inc,Technology,North America,Equity,35.24,16441.94,13975.65
+C001,P001,d6427200-ad94-41c7-93d8-be5097353512,2023-02-28,GOOGL,Leon-Morgan,Finance,Europe,Equity,82.9,13484.75,11462.04
+C001,P001,d16467d0-c18d-4aee-9e01-443fa650cf41,2023-02-28,AMZN,"Williams, Crawford and Allen",Finance,Europe,Bond,58.56,22258.11,18919.39
+C001,P001,2b1c2323-5164-49e8-8158-caba277277fd,2023-03-31,AMZN,Crawford Ltd,Technology,Europe,ETF,99.44,34702.01,29496.71
+C001,P001,8df5b29d-5984-4dde-ab30-90feaecbfe1a,2023-03-31,MSFT,Spencer LLC,Technology,Europe,Equity,69.11,25165.85,21390.97
+C001,P001,a3db617a-4e61-4be3-a99c-e0969dfebd3a,2023-03-31,AMZN,Smith and Sons,Finance,North America,ETF,70.95,29526.75,25097.74
+C001,P001,6871b638-539e-46d3-8c32-e4ab9d359369,2023-04-30,AAPL,Cruz-Brooks,Finance,North America,Equity,35.73,16309.77,13863.3
+C001,P001,c39bc0d5-4465-43ea-8db2-71552c469f6d,2023-04-30,NVDA,Nelson-Allen,Finance,Europe,Equity,64.23,28692.19,24388.36
+C001,P001,67a54b04-a4e7-4686-9800-8add1ed2f87d,2023-04-30,AMZN,"Bennett, White and Jones",Technology,Asia,Equity,54.77,8192.63,6963.73
+C001,P001,3650d230-0578-4bf9-a07c-c24d2c822674,2023-05-31,NVDA,Smith-Vazquez,Healthcare,Asia,Bond,35.87,4023.73,3420.17
+C001,P001,f0602dbf-102c-4ae1-99cf-681c2c0b3894,2023-05-31,AMZN,Jones-Garza,Technology,Asia,ETF,54.84,18824.73,16001.02
+C001,P001,8bc502db-bfb6-4653-94bf-498db6150ebe,2023-05-31,AMZN,Miller-Odonnell,Technology,Europe,Equity,68.06,31530.5,26800.93
+C001,P001,d5d772b2-fbf8-4141-a27a-6a69d2eb60f2,2023-06-30,NVDA,"Mcdonald, Brown and Thomas",Finance,Europe,Bond,89.2,38553.58,32770.54
+C001,P001,88d441ea-1a22-4cf1-8b0b-bb863e91e051,2023-06-30,NVDA,Clayton-Harrell,Technology,North America,ETF,65.0,9765.63,8300.79
+C001,P001,d1132aa4-40d5-4419-84fc-85b69eb88548,2023-06-30,AAPL,"Johnson, Brown and Carter",Technology,Asia,Bond,81.86,26997.24,22947.65
+C001,P001,ac6b07be-4f24-4bfd-a5df-e900ead001b2,2023-07-31,AMZN,Jones-Mendez,Finance,Europe,Bond,63.79,31397.77,26688.11
+C001,P001,11444ec3-89ad-49a2-aab9-10393fdcd532,2023-07-31,AMZN,Watkins Inc,Technology,Europe,Equity,13.74,3530.28,3000.74
+C001,P001,e8da3f1d-4cd8-4895-b81d-3ea676e50fb6,2023-07-31,NVDA,Gonzalez-Irwin,Healthcare,Asia,ETF,99.45,32622.44,27729.08
+C001,P001,bfef298e-8fd2-4419-81ab-add940fee3c3,2023-08-31,AAPL,Pacheco LLC,Healthcare,Europe,ETF,71.97,26505.52,22529.69
+C001,P001,68a6497c-19a1-4373-b662-1fa1796bfddb,2023-08-31,AAPL,Thompson-May,Technology,Asia,ETF,73.2,21041.8,17885.53
+C001,P001,db87e5e5-2cd0-4589-884f-d40e335f7913,2023-08-31,AMZN,Clark-Gill,Technology,Europe,Bond,30.26,5647.71,4800.55
+C001,P001,6d120e70-4469-4252-a4fb-cf986c51e004,2023-09-30,AAPL,"Miller, Johnson and Watkins",Finance,Europe,Bond,80.79,25053.78,21295.71
+C001,P001,e105ffc4-02b3-4014-bc32-1db2aa4e0c77,2023-09-30,AMZN,"Jones, Johnson and Davis",Finance,Europe,Bond,23.62,5741.32,4880.12
+C001,P001,8ce8595e-6066-4d56-89b4-c8c343a0a105,2023-09-30,NVDA,Briggs LLC,Technology,Asia,Bond,70.79,23213.99,19731.89
+C001,P001,fe577147-7a4c-48cb-825c-146e0e13d52e,2023-10-31,AMZN,"Chang, Lewis and Hutchinson",Healthcare,Europe,ETF,90.55,16598.52,14108.74
+C001,P001,22f34217-63f2-4503-b534-b8a92972a403,2023-10-31,GOOGL,Larsen-Acevedo,Finance,North America,Equity,28.34,10707.6,9101.46
+C001,P001,5ad7945c-54a1-43a6-9d7a-a393618353a8,2023-10-31,AAPL,Castillo-Espinoza,Healthcare,Europe,Equity,94.3,41193.59,35014.55
+C001,P001,4b4a6a0c-d593-493c-a3d3-02918d3b1693,2023-11-30,AMZN,Parker LLC,Finance,Europe,Equity,89.62,32997.21,28047.63
+C001,P001,503945e3-3643-449c-98a2-06f1ce64f783,2023-11-30,AMZN,Hardy-Macias,Technology,Asia,ETF,40.76,4443.91,3777.32
+C001,P001,c7af49fe-85b7-45d0-bf35-326291747245,2023-11-30,AAPL,White-Bradley,Finance,North America,ETF,83.34,33382.71,28375.31
+C001,P001,13124eb6-1804-4fdc-8d82-e6df4136f649,2023-12-31,NVDA,"Bray, Moore and Patrick",Healthcare,Europe,ETF,83.24,32796.06,27876.65
+C001,P001,880aa05a-a920-4bdd-9467-3559aab07ddf,2023-12-31,MSFT,"Davis, Payne and Griffin",Technology,Asia,Bond,37.45,9720.51,8262.43
+C001,P001,a2d1fa02-5107-4a1e-a2bd-4da232ab9c18,2023-12-31,GOOGL,"Vargas, Wilson and Jacobs",Healthcare,North America,ETF,89.18,11001.52,9351.29
+C001,P001,f5d25ca0-b7d8-46da-83a0-82e4fa6f1bfc,2024-01-31,NVDA,"Davis, Cordova and Green",Finance,North America,ETF,44.07,9966.67,8471.67
+C001,P001,b8da9886-faf4-4a55-a6b9-b376f9317c7c,2024-01-31,NVDA,"Hale, Morgan and Tucker",Technology,North America,Equity,71.37,12117.23,10299.64
+C001,P001,4a28dec4-b743-4791-b6ee-f0206e86e54a,2024-01-31,NVDA,Bowers Ltd,Technology,Asia,Bond,15.53,4050.32,3442.77
+C001,P001,6e8dff3a-795e-47ec-9b20-38dddb8e59f6,2024-02-29,MSFT,"Gonzalez, Nelson and Lewis",Technology,Europe,ETF,84.85,32777.07,27860.51
+C001,P001,f0a470da-7679-4098-892f-68b17a66dc3d,2024-02-29,AMZN,Simpson Ltd,Finance,Asia,Equity,64.69,21732.22,18472.39
+C001,P001,eebc8153-19f1-4c9d-937d-72620b26bcd1,2024-02-29,GOOGL,Porter-Meyers,Technology,Europe,Equity,95.78,12160.34,10336.29
+C001,P001,a6ac9307-0572-463c-a56a-0ce277fb4124,2024-03-31,NVDA,"Rodriguez, Zavala and Smith",Technology,Asia,Bond,72.21,21408.93,18197.59
+C001,P001,51d82393-b226-4123-ae83-8d9d0fe74962,2024-03-31,AMZN,Martin-Banks,Technology,Europe,Equity,16.78,6693.19,5689.21
+C001,P001,7d689a5e-20ba-4a14-8615-4c3cbada09ea,2024-03-31,GOOGL,Choi and Sons,Finance,Asia,Equity,21.29,8446.23,7179.29
+C001,P001,1925a971-d942-4440-a934-a4ca351ca2ea,2024-04-30,MSFT,Robles-Rivera,Technology,Asia,Bond,80.32,12637.49,10741.87
+C001,P001,0818a86e-a3f1-4c87-9303-b15879d770d5,2024-04-30,GOOGL,Carpenter-Hughes,Healthcare,Europe,Equity,80.19,23305.73,19809.87
+C001,P001,c50f0f86-d5bd-4c3c-abb3-7785c23886c6,2024-04-30,GOOGL,Jones-Hines,Finance,Europe,ETF,77.8,22230.33,18895.78
+C001,P001,93ef218b-3505-45bb-9986-e682080a8a5d,2024-05-31,AMZN,"Bradshaw, Hall and James",Technology,Europe,Bond,44.64,18766.32,15951.37
+C001,P001,9094a107-08dd-4ce7-a79e-de254f108089,2024-05-31,AAPL,Wright PLC,Technology,Asia,Equity,35.52,12045.12,10238.36
+C001,P001,a467af9d-27d1-4b7d-bb1d-c910a482d55a,2024-05-31,AMZN,Jordan-Frey,Technology,North America,Equity,52.38,12619.49,10726.56
+C001,P001,df1b3189-4f35-4598-b7e0-28aac8f05ae6,2024-06-30,MSFT,Aguirre-Rivera,Technology,Asia,Bond,44.51,5131.82,4362.05
+C001,P001,fc020ee4-8c76-4615-801c-a5b9b25d8871,2024-06-30,GOOGL,Bautista-Lewis,Healthcare,Asia,Bond,30.57,11438.63,9722.84
+C001,P001,64f87c2d-dd16-4e44-8d97-87054f95394f,2024-06-30,AAPL,Taylor-Weiss,Healthcare,North America,Equity,28.54,5746.6,4884.61
+C001,P001,06fbca6a-c3a1-4c56-9be2-9524168a0362,2024-07-31,GOOGL,Peck Group,Healthcare,Asia,Equity,85.05,18079.51,15367.59
+C001,P001,e6181b40-e8a3-47e1-ae82-9361d0f5bbe1,2024-07-31,AMZN,Duran-West,Finance,Europe,ETF,45.37,14399.04,12239.18
+C001,P001,fd8a9999-8fa1-4506-9522-e007ddf38782,2024-07-31,GOOGL,"King, Miller and Nelson",Technology,Asia,Equity,40.05,15526.84,13197.81
+C001,P001,87166a7c-8690-4040-812a-abf4f0ebd78c,2024-08-31,AAPL,Patterson and Sons,Technology,Europe,Equity,56.54,23587.95,20049.75
+C001,P001,37643c41-2657-486f-b92b-e1ac7f88b769,2024-08-31,AAPL,Monroe PLC,Healthcare,North America,Equity,70.29,14832.29,12607.45
+C001,P001,17d8accd-d9cc-4832-908c-e26bbe7c29cb,2024-08-31,GOOGL,"Wolfe, Mccormick and Long",Healthcare,Europe,Equity,36.53,5585.35,4747.55
+C001,P001,229d8ea7-fa55-4b95-96ef-69bab9e82d79,2024-09-30,MSFT,"Farrell, Wilson and Gibbs",Healthcare,North America,Bond,26.19,5798.07,4928.36
+C001,P001,73d84acb-c41c-45d5-a729-f8e1edd99a4f,2024-09-30,GOOGL,"Perez, Alexander and Bruce",Finance,Europe,Bond,91.23,35056.64,29798.15
+C001,P001,391bf51a-acba-4e16-8cf5-c90c743c554e,2024-09-30,MSFT,Reed Group,Finance,Europe,Equity,14.25,4401.69,3741.44
+C001,P001,e92c6e49-44c6-4466-95a1-479bf679c531,2024-10-31,MSFT,Evans Ltd,Healthcare,North America,Equity,38.79,16010.69,13609.09
+C001,P001,5da8b733-4d55-44ae-8985-cfc992ca2dc0,2024-10-31,NVDA,Collins PLC,Finance,Asia,Bond,36.84,8930.49,7590.92
+C001,P001,58a2b550-4463-4be4-8096-eed00f2e7115,2024-10-31,GOOGL,"Hill, Arnold and Rivas",Technology,North America,Bond,63.46,8681.35,7379.15
+C001,P001,1ed89d5c-9f3a-4078-a99a-918b89ae007c,2024-11-30,NVDA,"Hawkins, Miles and Nelson",Finance,Asia,Bond,96.87,27129.42,23060.0
+C001,P001,b7a9fac7-5586-48bc-b235-01b9739c67b0,2024-11-30,MSFT,Velasquez Group,Finance,North America,ETF,21.56,9056.75,7698.24
+C001,P001,3463b3b2-6104-4977-93c9-7e08149c6193,2024-11-30,NVDA,Pugh-Barnes,Finance,Asia,Equity,94.91,46435.45,39470.13
+C001,P001,740dbb1d-d74f-4c46-81a8-ea55cdc4263b,2024-12-31,AMZN,Kidd-Nelson,Technology,Europe,Bond,58.3,24508.43,20832.16
+C001,P001,16e0d836-a40c-4938-9bb4-0aef27c4f218,2024-12-31,GOOGL,Morrison-Guzman,Technology,Asia,ETF,83.31,19982.98,16985.54
+C001,P001,f1bc5b3e-6c17-4a38-845a-2efde01358c3,2024-12-31,GOOGL,Robinson PLC,Technology,Europe,Equity,33.78,10979.44,9332.52
+C002,P002,b9bf962f-7c1c-46ea-a168-e109a4735320,2020-01-31,GOOGL,"Gibson, Lam and Hall",Finance,North America,Bond,48.59,13793.7,11724.65
+C002,P002,9ad1f624-4d9e-489b-b213-31aea16a86b0,2020-01-31,GOOGL,Marquez-Holloway,Healthcare,Asia,Equity,42.82,16084.09,13671.48
+C002,P002,deaad7e9-f4cc-4026-afbf-7c59cc800f15,2020-01-31,MSFT,Smith-Gonzalez,Finance,Asia,ETF,88.19,39000.32,33150.27
+C002,P002,3bc4d42f-dba3-44d6-bbdf-d766f2840c90,2020-02-29,NVDA,"Wong, White and Jennings",Technology,North America,Equity,99.39,38187.31,32459.21
+C002,P002,5196ca83-0db7-411d-a35d-44cd1d755d83,2020-02-29,GOOGL,"Bowman, Harris and Graves",Finance,North America,Bond,53.65,20063.54,17054.01
+C002,P002,50dc0d16-3f3c-475f-91ca-4c034c4f7542,2020-02-29,NVDA,Fleming Inc,Technology,Asia,Equity,91.21,25697.6,21842.96
+C002,P002,0b8c2687-964e-4dd4-b735-ca5807a4c84a,2020-03-31,AAPL,"Watts, Phillips and Lucas",Technology,Asia,Bond,27.16,9891.01,8407.36
+C002,P002,f6ed8c0c-fcd6-45a0-8839-02d97b1db8a7,2020-03-31,NVDA,Oneill-Ray,Healthcare,North America,ETF,81.17,28163.61,23939.07
+C002,P002,e1bbd3b1-81bd-4857-bb0b-1d895383c456,2020-03-31,AMZN,Mckinney-Freeman,Technology,Asia,Bond,49.81,5909.34,5022.94
+C002,P002,29a2b4d9-39a0-4b32-aef6-60e88a243e7a,2020-04-30,MSFT,Leach-Ryan,Healthcare,Europe,Bond,77.03,32440.44,27574.37
+C002,P002,b46a924b-d4b2-47d8-9049-5bcb5e10b2be,2020-04-30,AMZN,Crawford Group,Technology,Europe,Bond,11.34,3651.64,3103.89
+C002,P002,51de2f39-55cd-421c-8bb3-2a7484fc1276,2020-04-30,NVDA,"Smith, Carlson and Holder",Finance,Asia,ETF,95.91,19565.32,16630.52
+C002,P002,a4713742-ef45-4ec8-bbf3-2737ead75ac1,2020-05-31,NVDA,Barry PLC,Finance,Europe,Bond,92.58,9924.92,8436.19
+C002,P002,54bb2f2a-534c-4252-ad56-60f9294f45ce,2020-05-31,MSFT,Kline and Sons,Finance,Asia,Bond,64.55,10050.67,8543.07
+C002,P002,e53f3def-d354-40eb-a471-e0e847b51a76,2020-05-31,MSFT,Roberts-Rose,Finance,North America,Bond,54.56,7631.41,6486.7
+C002,P002,38d7f062-e31d-4ff0-b949-e4d1dd758e66,2020-06-30,AAPL,Williams Inc,Finance,Europe,Equity,32.18,9902.99,8417.54
+C002,P002,bef799dc-4870-4b97-83a4-d5e767e9ce08,2020-06-30,GOOGL,Lopez Ltd,Technology,Europe,Bond,67.95,26794.81,22775.59
+C002,P002,6aeb1f60-c539-4463-84aa-dffbbbb4942a,2020-06-30,MSFT,"Morgan, Brown and Ruiz",Finance,North America,Equity,66.65,10725.51,9116.69
+C002,P002,eaeede78-afce-4289-8b46-3466a7d20211,2020-07-31,GOOGL,Anderson-Neal,Healthcare,North America,ETF,36.73,10119.48,8601.56
+C002,P002,2fb7fbef-446c-4324-bc88-34298dde8a6e,2020-07-31,AMZN,"Johnson, Lane and Cross",Technology,North America,Bond,40.25,16438.81,13972.99
+C002,P002,3c25b245-8142-4b33-aba2-a43983ac7926,2020-07-31,AMZN,Knox-Pruitt,Finance,Europe,Equity,15.86,2715.67,2308.32
+C002,P002,a3dc0ac6-9cfc-4b54-afc5-5d32607fa769,2020-08-31,MSFT,Sullivan LLC,Healthcare,Asia,Bond,18.08,8659.75,7360.79
+C002,P002,4abe1b90-9662-4dc0-8e2b-79e2db519c43,2020-08-31,GOOGL,Brown Group,Technology,North America,Bond,71.8,34820.48,29597.41
+C002,P002,9e82bbcc-8f4d-4f5a-8826-6bd28945e33b,2020-08-31,MSFT,Gordon Inc,Healthcare,Asia,Equity,22.9,9101.94,7736.65
+C002,P002,b3993a9d-4090-4a16-89f9-56e0e0bbe542,2020-09-30,AAPL,"Phillips, Dunn and Green",Technology,Europe,Equity,66.04,8363.33,7108.83
+C002,P002,bdc81868-04cc-4e56-863e-66a2889142b6,2020-09-30,GOOGL,Ramos-Pope,Finance,Europe,Equity,37.16,7334.76,6234.55
+C002,P002,3bfbe364-e556-4823-a67c-6ff00b0fcc06,2020-09-30,MSFT,Johnson LLC,Healthcare,Asia,Bond,68.3,13525.85,11496.97
+C002,P002,a3778dc7-0ba9-43de-8f46-b168dba0aa9d,2020-10-31,NVDA,Bennett and Sons,Finance,North America,Equity,91.4,39390.24,33481.7
+C002,P002,eb8ac2c1-a603-46a0-b1aa-8a5c7891eb31,2020-10-31,MSFT,Evans-Tate,Technology,Asia,Equity,47.24,8302.17,7056.85
+C002,P002,84f424c8-eb16-4bff-84da-3b94ccf983e4,2020-10-31,AAPL,Russell Ltd,Technology,Asia,Equity,75.09,19889.31,16905.92
+C002,P002,964d32d7-a78a-4ae7-8404-b259bb714a11,2020-11-30,AMZN,"Gilbert, Wagner and Brown",Technology,Asia,Bond,29.77,9562.66,8128.26
+C002,P002,488eb10b-39fc-496a-a2ec-516874d73753,2020-11-30,MSFT,"Cruz, Hayes and Taylor",Technology,North America,Bond,54.6,24051.59,20443.85
+C002,P002,00b08998-276b-4f24-b4d6-255dbb85ad2a,2020-11-30,NVDA,"Adkins, Harris and Thompson",Healthcare,Europe,ETF,89.82,30434.82,25869.59
+C002,P002,6c985e28-42af-44c7-bd86-5022d9c2a061,2020-12-31,MSFT,Kim Inc,Technology,North America,Equity,77.19,19234.88,16349.65
+C002,P002,85c98c18-32be-4ced-a9d4-5a4f7d1b2e9f,2020-12-31,GOOGL,"Blackwell, Clark and Hartman",Healthcare,North America,Bond,31.38,12202.02,10371.71
+C002,P002,02e177bf-6109-44b1-ae13-e68138009b72,2020-12-31,MSFT,"Rogers, Yates and Page",Technology,Europe,ETF,10.86,4784.68,4066.98
+C002,P002,eca93448-131e-45e2-a1d5-74b7f692ff69,2021-01-31,AMZN,"Kelly, Sanchez and Reed",Technology,Europe,Equity,96.25,22604.45,19213.78
+C002,P002,4e446fb6-e440-4a0d-a99c-7df89e4a5827,2021-01-31,GOOGL,"Bailey, Mcdowell and Harrison",Finance,North America,Equity,67.88,29679.85,25227.88
+C002,P002,5e1f1f9f-42ae-4072-a213-90e54e8aa31e,2021-01-31,MSFT,"Carney, Garcia and Lam",Technology,Europe,ETF,83.04,31890.54,27106.96
+C002,P002,65e7f336-af5a-4054-860b-6b2240d12066,2021-02-28,MSFT,Sandoval Ltd,Technology,Asia,Bond,78.27,35325.51,30026.69
+C002,P002,b16c896d-caa6-4463-a0cc-03d4faf97f3c,2021-02-28,NVDA,Johnson and Sons,Healthcare,Europe,Bond,25.2,8123.17,6904.7
+C002,P002,2c7afdd5-e39f-44ce-baac-317f9750b3e8,2021-02-28,MSFT,Gomez-Heath,Healthcare,Europe,Bond,93.04,29497.01,25072.46
+C002,P002,3285bf4f-70ea-4502-bdd6-c49c18aafdd5,2021-03-31,AAPL,Rodriguez Group,Healthcare,Asia,ETF,19.63,2193.57,1864.53
+C002,P002,ef08e68a-ec98-47eb-b8dc-7701e0c44269,2021-03-31,AMZN,Gonzalez PLC,Finance,Asia,Bond,28.47,8658.43,7359.67
+C002,P002,0ce97d4a-dec3-423e-a47b-859b18b71df6,2021-03-31,MSFT,"Ball, Burke and Cain",Finance,North America,ETF,45.85,16985.29,14437.5
+C002,P002,d309bf0d-75a6-4799-8aac-2bd00094b481,2021-04-30,MSFT,Holland-Maddox,Healthcare,Europe,ETF,33.42,13559.9,11525.91
+C002,P002,3df7fd93-6e76-44c3-858d-a5ae52dbff58,2021-04-30,AMZN,"Jensen, Jones and Vargas",Technology,Asia,Equity,25.15,11594.54,9855.36
+C002,P002,8bfb7172-cd99-4b51-8c06-147f8a287aeb,2021-04-30,AMZN,"Ellis, Allen and Davis",Finance,North America,ETF,38.81,11758.0,9994.3
+C002,P002,1ded662a-5b35-4e7a-8a68-de32da3d48b1,2021-05-31,GOOGL,Jensen-Chapman,Finance,Europe,Bond,77.49,12237.99,10402.29
+C002,P002,b6275960-7b9c-4275-af59-cc172170b794,2021-05-31,AMZN,Lopez-Smith,Finance,Asia,Bond,76.97,21750.07,18487.56
+C002,P002,6c17e441-85ec-4f51-a60e-5765e86d9b50,2021-05-31,GOOGL,"Turner, Perry and Mcdaniel",Healthcare,Asia,Bond,85.09,15751.11,13388.45
+C002,P002,2bdf1ebe-3f89-4345-8901-5b31e7e8336b,2021-06-30,NVDA,Torres Inc,Healthcare,Asia,Bond,96.84,39582.85,33645.43
+C002,P002,6588187b-a748-41ba-848e-4d15c23555b4,2021-06-30,AAPL,Haynes-Dunn,Healthcare,North America,Bond,64.07,26625.69,22631.83
+C002,P002,9df3617b-f8e4-4353-9f48-b22e56036841,2021-06-30,GOOGL,Hayes-Mason,Finance,North America,Bond,53.88,10766.39,9151.43
+C002,P002,195d0885-ba48-498d-b5c2-90bc5f8a52c3,2021-07-31,GOOGL,Jenkins Group,Healthcare,Europe,Equity,78.38,21511.9,18285.12
+C002,P002,b622dd1d-61a6-49c8-8c48-ec8a5369c9e9,2021-07-31,MSFT,"Cooper, Hunter and Todd",Technology,North America,Equity,60.35,21759.76,18495.8
+C002,P002,fac9de4b-9bde-4672-abb5-5e9413f199aa,2021-07-31,MSFT,Bray-Thompson,Technology,North America,Equity,33.52,4290.13,3646.61
+C002,P002,826893e8-041b-44ed-9974-41a74c77d065,2021-08-31,GOOGL,"Gonzalez, Sanchez and Howard",Finance,North America,Bond,18.59,4402.03,3741.73
+C002,P002,5245c366-beb0-41a0-806d-0c498216bcda,2021-08-31,NVDA,Farmer PLC,Finance,North America,Bond,25.95,7013.22,5961.23
+C002,P002,cb4c7862-b64f-4b5d-89d1-adc6745d4802,2021-08-31,AAPL,Chapman Group,Finance,Asia,Bond,85.22,24681.29,20979.1
+C002,P002,315d708f-9a09-4fba-88d0-f9ef5ee70852,2021-09-30,MSFT,"Mendoza, Miller and Sosa",Healthcare,Asia,Equity,92.9,24695.88,20991.5
+C002,P002,1e8d0279-8ca5-4d59-b2b1-db431ffcfc2b,2021-09-30,AAPL,Schmidt LLC,Healthcare,Asia,Bond,85.57,40484.83,34412.1
+C002,P002,dfd46f11-8f13-4314-8282-40bd16cfeda8,2021-09-30,MSFT,Long-Martinez,Finance,Europe,Bond,41.59,8043.96,6837.37
+C002,P002,fbd0ea8e-0d3a-4d70-9021-40e1b96db235,2021-10-31,MSFT,Hunter Inc,Healthcare,Europe,Bond,60.32,13270.97,11280.33
+C002,P002,cdafcc77-a72d-404d-a58b-f5a817e1453e,2021-10-31,MSFT,"Roberts, Smith and Bishop",Healthcare,North America,Bond,96.28,33987.31,28889.22
+C002,P002,e4099e8d-8ad3-45ee-b891-70c111de66d0,2021-10-31,AMZN,Grant-Owen,Finance,North America,Bond,11.33,4108.13,3491.91
+C002,P002,9e0f7d51-1121-4420-a462-6bc8b4415de1,2021-11-30,AAPL,"Watson, Hanna and Barrett",Finance,Europe,Equity,84.12,27411.9,23300.12
+C002,P002,82bf99d1-954e-4ba1-8afb-23c62192be27,2021-11-30,GOOGL,"Sutton, Grant and Martin",Finance,Europe,ETF,74.43,9329.01,7929.66
+C002,P002,8c4775d2-8f21-4bee-a4dd-d1b6b3fc0ca7,2021-11-30,AMZN,Caldwell Group,Finance,North America,Bond,45.59,11442.3,9725.95
+C002,P002,b20dce34-9ba9-4d86-b8a1-c2f0f1a11440,2021-12-31,NVDA,"Davis, Orr and Holt",Healthcare,North America,Bond,53.06,8820.58,7497.49
+C002,P002,e70496cf-cf57-489e-a54c-7d03e1a61ad3,2021-12-31,AMZN,Hayden-Maldonado,Finance,Europe,ETF,86.21,9996.26,8496.82
+C002,P002,ef2568d6-a4f7-417d-92cb-15122cb8675b,2021-12-31,NVDA,"Fleming, Richards and Thomas",Technology,Asia,Bond,90.09,21420.3,18207.26
+C002,P002,f46c2eaa-4650-41c7-9ea6-b74130da04b2,2022-01-31,GOOGL,"Nelson, Kennedy and Christian",Technology,North America,ETF,12.59,1474.45,1253.28
+C002,P002,0026dd69-2c1e-4df4-9abd-7ce8fc476283,2022-01-31,AAPL,"Palmer, Jackson and Ali",Finance,Europe,Equity,68.88,24055.81,20447.44
+C002,P002,541fc5b5-15bc-437d-81c7-d9fbd2fb2270,2022-01-31,NVDA,"Wheeler, Estes and Burns",Healthcare,North America,ETF,58.13,16882.63,14350.24
+C002,P002,9c7b9493-b469-46cd-92c5-a3880e7f7ba5,2022-02-28,NVDA,Wood-Cantrell,Technology,Asia,Equity,29.37,3147.37,2675.27
+C002,P002,1edb27d1-270c-4c56-ad59-7d34caea80cd,2022-02-28,GOOGL,Fuller-Hart,Healthcare,North America,ETF,40.93,18459.88,15690.9
+C002,P002,f9eb4943-6173-4bc0-bed3-42f2d8d72995,2022-02-28,NVDA,"Smith, Russell and Price",Finance,Asia,Equity,91.02,28309.64,24063.19
+C002,P002,871ca804-7243-45b5-9d88-ac9e87dfe4c7,2022-03-31,MSFT,"Leach, Thompson and Williams",Healthcare,Europe,ETF,93.52,40715.95,34608.56
+C002,P002,54d18536-0c1d-460b-8e44-ce301870728c,2022-03-31,NVDA,Gray and Sons,Finance,Asia,Bond,11.39,4193.55,3564.52
+C002,P002,2d6bac21-641c-4898-b7da-02093d952853,2022-03-31,NVDA,"Smith, Bentley and Livingston",Healthcare,Asia,Bond,47.0,7399.13,6289.26
+C002,P002,c18605fc-47f8-4c58-9ffe-a27be0824042,2022-04-30,GOOGL,"Blair, Perez and Mcbride",Healthcare,Europe,Bond,61.07,9966.76,8471.74
+C002,P002,d117dee6-0be3-4a88-bb3d-b841e6189065,2022-04-30,AMZN,Cole-Gibson,Finance,Europe,ETF,36.86,8183.21,6955.73
+C002,P002,5f910f00-17a5-4c75-a32d-cf54c9f592d9,2022-04-30,NVDA,"Davis, Sims and Hall",Healthcare,Europe,Equity,21.98,7481.37,6359.16
+C002,P002,57101a62-2330-4609-b334-d873f68d6a67,2022-05-31,NVDA,"Myers, Stafford and Reid",Healthcare,Europe,ETF,24.17,7833.45,6658.43
+C002,P002,22997e6a-cb22-45f7-9cac-83eb157a2fb5,2022-05-31,NVDA,Fox and Sons,Finance,North America,Bond,58.18,17054.7,14496.49
+C002,P002,44c4142d-23d8-4d40-8e9b-44cae1b1fa09,2022-05-31,GOOGL,"Paul, White and Graham",Healthcare,Asia,ETF,46.12,18090.93,15377.29
+C002,P002,3c008e15-70bb-4975-9c7b-221acb69dfd1,2022-06-30,GOOGL,Bowman PLC,Technology,Asia,ETF,31.94,15953.42,13560.41
+C002,P002,db5b642b-51db-4968-af07-4f1c9acd166b,2022-06-30,NVDA,Foster Ltd,Technology,Europe,ETF,95.97,47140.93,40069.79
+C002,P002,5b64370e-ead8-4af0-a97c-949e7b72d149,2022-06-30,AAPL,Carter PLC,Technology,North America,Equity,43.56,11306.98,9610.94
+C002,P002,bd1e4f70-e992-48e0-9cda-5e2cf1f6492e,2022-07-31,AMZN,Meyer PLC,Technology,Europe,Equity,69.97,18823.03,15999.58
+C002,P002,453a692f-9d2e-4956-b8df-42ce0fd58c48,2022-07-31,NVDA,"Sanchez, Bradford and Ferguson",Technology,North America,ETF,21.77,6658.81,5659.99
+C002,P002,f7a720d1-db7a-4423-85f8-7ed5c315d6fb,2022-07-31,AMZN,Meadows-Gonzales,Healthcare,Europe,ETF,28.81,3118.8,2650.98
+C002,P002,775f3864-1833-41d3-bdbe-56533e251071,2022-08-31,GOOGL,"Hoffman, Nelson and Shaffer",Healthcare,North America,ETF,39.98,4245.0,3608.25
+C002,P002,2c5ca329-751a-4d85-833c-9c5e64628851,2022-08-31,GOOGL,Juarez Group,Technology,Asia,Bond,37.55,15326.74,13027.73
+C002,P002,1bd18427-1fd5-4af3-a673-dcd5c1928c3b,2022-08-31,AAPL,Fischer PLC,Healthcare,Europe,Bond,48.76,15193.16,12914.18
+C002,P002,e825bef3-e638-4c14-bdad-1e351f0a5f85,2022-09-30,AAPL,"Harrison, Fox and Mccall",Technology,North America,ETF,63.72,15312.69,13015.79
+C002,P002,3a65a748-6a92-4625-8aab-b0701c797017,2022-09-30,MSFT,Strickland Ltd,Finance,Europe,ETF,51.31,20288.6,17245.31
+C002,P002,8ec38b2d-a385-4092-acd5-3a450206fe53,2022-09-30,MSFT,"Jones, King and Lamb",Technology,North America,ETF,89.56,29278.12,24886.4
+C002,P002,8619e9c1-be31-4d41-8ec6-fa8ed0cf48c7,2022-10-31,AAPL,"Gomez, Neal and Elliott",Finance,Europe,ETF,24.3,6334.55,5384.37
+C002,P002,c8b178e5-9c2d-4605-b131-039c07c6d4fb,2022-10-31,MSFT,Rodgers-Gomez,Technology,Asia,ETF,45.63,12953.7,11010.64
+C002,P002,49625a0c-dbe9-4cbc-a883-1b2c34538583,2022-10-31,AAPL,Villanueva-Jenkins,Finance,North America,ETF,74.12,28976.78,24630.27
+C002,P002,f165b4ab-a505-4998-ab14-650e64e839a1,2022-11-30,AAPL,"Lawson, Stone and Tucker",Finance,Asia,Equity,51.12,24939.96,21198.97
+C002,P002,4ac5d79a-37b9-483c-8f70-f1f2d5bc7c02,2022-11-30,AAPL,"Bowman, Taylor and Ortiz",Healthcare,Asia,ETF,80.63,21489.91,18266.42
+C002,P002,307f4e3f-1dba-4772-ad6d-a2ac11e7cdf2,2022-11-30,AAPL,"Johnson, Brown and Durham",Technology,North America,ETF,68.27,29558.57,25124.78
+C002,P002,b3395841-593d-434d-a3fb-e17eb2f77f84,2022-12-31,GOOGL,"Crawford, Ramirez and Zhang",Finance,Asia,Bond,26.14,12660.8,10761.68
+C002,P002,36f37203-472d-4233-a6e3-923daeeae377,2022-12-31,AAPL,Miller-Walters,Healthcare,Asia,Equity,61.2,22834.18,19409.06
+C002,P002,fb7746a8-6b01-46ed-a801-8d0f5b894e05,2022-12-31,NVDA,Snyder-Moran,Technology,Europe,Equity,49.56,18561.48,15777.26
+C002,P002,21c9c3f4-72e5-4857-87fd-6c75817719ce,2023-01-31,NVDA,"Good, Cooper and Estrada",Healthcare,North America,ETF,62.79,22236.86,18901.33
+C002,P002,d007ca8e-2876-476c-80f2-ab0e6ca06a11,2023-01-31,AAPL,Daniels Group,Healthcare,Europe,Equity,24.67,6720.83,5712.7
+C002,P002,4808298a-2370-45b1-9a8f-1959acb7a93f,2023-01-31,GOOGL,"Graves, Khan and Thornton",Finance,North America,Bond,23.4,6079.91,5167.93
+C002,P002,64e1dd8a-a325-4b39-950f-462e3a499ece,2023-02-28,MSFT,Everett PLC,Finance,Asia,Equity,10.27,4770.7,4055.1
+C002,P002,c25c3a46-937d-4455-8c88-325516160825,2023-02-28,NVDA,"Watkins, Lam and Dixon",Healthcare,North America,Equity,32.74,8680.68,7378.58
+C002,P002,8c34f245-36e5-4567-aebf-9ad5b4b9b2a1,2023-02-28,NVDA,Phillips-Olson,Finance,Europe,Equity,99.16,47722.45,40564.08
+C002,P002,5fd6ca4d-132a-4a02-b3b7-30946e12fded,2023-03-31,MSFT,Baker-Bowman,Technology,Asia,Bond,83.69,33402.59,28392.2
+C002,P002,b180e85d-2f98-4c08-8b7e-07cc21bf9d67,2023-03-31,AAPL,"Jefferson, Johnson and Watson",Healthcare,Europe,ETF,51.81,25099.38,21334.48
+C002,P002,12f551b4-dc73-4a35-a446-9e2bc01a30f6,2023-03-31,NVDA,"Day, Lopez and Daniels",Healthcare,Asia,Equity,52.52,22949.98,19507.48
+C002,P002,166fb9fa-2c66-4e47-b988-d07214d63ea4,2023-04-30,AMZN,"Powers, Snyder and Cooper",Technology,Europe,Bond,59.3,20196.51,17167.03
+C002,P002,770acf84-5603-4f12-849a-65db9036b527,2023-04-30,MSFT,Obrien-Buck,Technology,Asia,Bond,75.88,20705.57,17599.73
+C002,P002,fd514739-c147-4b3a-9995-a43683bc75af,2023-04-30,AAPL,"Sanchez, Snow and Ramos",Finance,Europe,Bond,98.41,10382.1,8824.79
+C002,P002,8baa5c5e-ddf0-4442-a833-f0c39d5c74ff,2023-05-31,GOOGL,Jenkins LLC,Healthcare,North America,Equity,80.5,19362.17,16457.84
+C002,P002,2cd06f3f-6c76-48ad-883e-545435414a09,2023-05-31,GOOGL,"Hayes, Vasquez and Simon",Finance,Asia,Bond,32.47,6338.68,5387.88
+C002,P002,e88845af-5056-4c81-9ded-937cab22a6b6,2023-05-31,NVDA,Martin Group,Healthcare,Europe,Equity,76.02,24363.34,20708.84
+C002,P002,28fbb161-aae1-4118-bdca-7ccf5b41909d,2023-06-30,GOOGL,Hayes-Vasquez,Finance,Asia,Bond,20.45,10204.24,8673.6
+C002,P002,fde6bd7f-ecd9-4119-a75d-2e76c753b3d7,2023-06-30,NVDA,Rodriguez-Zimmerman,Finance,Europe,Equity,95.9,36327.26,30878.17
+C002,P002,edbae541-3308-4cdc-b91e-f11e9cf18862,2023-06-30,GOOGL,Newman-Case,Technology,Europe,Equity,74.14,14871.14,12640.47
+C002,P002,a350c5cf-9d45-4dc4-ac64-727bc63ea2e3,2023-07-31,GOOGL,"Thompson, Figueroa and Cooper",Healthcare,North America,Equity,11.61,5445.27,4628.48
+C002,P002,339d347d-7831-416d-a874-90af6c030c9a,2023-07-31,NVDA,"King, Shelton and Wiley",Finance,Europe,ETF,92.99,21252.49,18064.62
+C002,P002,95b667fb-513f-46c1-937d-feafa1ba0595,2023-07-31,GOOGL,Thompson and Sons,Healthcare,Asia,Equity,43.5,9572.17,8136.34
+C002,P002,26add84b-c454-409d-860a-f16803b663ab,2023-08-31,NVDA,Anderson Group,Healthcare,Asia,ETF,43.55,18341.12,15589.95
+C002,P002,f6a343f0-1b9a-422b-a42b-b8a98a580978,2023-08-31,NVDA,Avila Ltd,Finance,North America,Bond,34.46,8232.62,6997.72
+C002,P002,e6d59584-e0eb-4134-8d6f-982be6a726c6,2023-08-31,AAPL,"Rojas, Jones and Carter",Healthcare,Europe,ETF,12.92,5400.3,4590.26
+C002,P002,9a8daf6d-95b5-49ae-b703-30bd0f76c875,2023-09-30,AMZN,"Welch, Prince and Medina",Finance,North America,ETF,10.72,4082.58,3470.2
+C002,P002,0cd153be-d312-4b33-addd-d885771e1c6b,2023-09-30,AAPL,Lopez-Ramirez,Finance,North America,ETF,71.46,27665.82,23515.95
+C002,P002,46f7c961-3d51-463f-93cb-50f834383bb6,2023-09-30,AMZN,"Gutierrez, Williams and Anderson",Finance,Asia,Bond,40.12,14769.29,12553.9
+C002,P002,de2548c1-805b-439b-8711-a0ca18a0e622,2023-10-31,MSFT,Johnston-Hardy,Healthcare,North America,Bond,41.0,14697.29,12492.7
+C002,P002,00552db7-6e5f-44e5-b88a-0b684fadff3b,2023-10-31,GOOGL,Nguyen-Owens,Technology,Europe,ETF,34.62,7318.19,6220.46
+C002,P002,bfa55f10-99b3-49ab-9243-64f37fc59f1c,2023-10-31,NVDA,Santiago-Anderson,Finance,North America,Equity,97.24,24061.55,20452.32
+C002,P002,c83699a1-ae99-4749-9ee8-8da9825f9166,2023-11-30,GOOGL,Evans-Hawkins,Finance,North America,Equity,59.3,26015.68,22113.32
+C002,P002,2cd00391-fda1-4d53-a207-bc50c1764d34,2023-11-30,GOOGL,Cole Inc,Healthcare,Europe,Bond,77.13,9807.04,8335.98
+C002,P002,0051f482-3d64-4d8e-8cbd-81d35adac55c,2023-11-30,AMZN,Olson-Pratt,Healthcare,North America,Equity,82.23,25309.09,21512.73
+C002,P002,8bd13012-0700-4173-aab6-51bed0e63d8d,2023-12-31,NVDA,Hines-Bailey,Technology,Asia,Bond,57.88,26795.68,22776.33
+C002,P002,0aebadcf-48a7-435a-a663-46f01904b7e9,2023-12-31,MSFT,"Freeman, Martinez and Martinez",Technology,North America,Bond,80.93,8212.45,6980.58
+C002,P002,f749ac53-1dc4-436d-8ca2-b6a892b277ad,2023-12-31,NVDA,Brown LLC,Healthcare,North America,Equity,49.99,22659.85,19260.87
+C002,P002,4ed3097a-1174-488b-b575-bf4a685e3e87,2024-01-31,MSFT,Jones Group,Finance,North America,ETF,65.05,24188.04,20559.83
+C002,P002,b1ff914b-3cf0-4e4b-9611-c26ae93f5248,2024-01-31,GOOGL,Gallagher-Fisher,Finance,Europe,Bond,71.19,27474.97,23353.72
+C002,P002,481dc69b-fefc-4964-b4b5-91019df369a5,2024-01-31,MSFT,"Hart, Martinez and Freeman",Finance,Europe,Bond,59.89,12419.66,10556.71
+C002,P002,7890a462-1611-4967-9ad5-9747cb85cb81,2024-02-29,NVDA,Lozano and Sons,Finance,Asia,Bond,59.76,12100.91,10285.77
+C002,P002,62b9b909-7a4e-43ca-9e94-b783dcb6ed25,2024-02-29,NVDA,Williams-Evans,Finance,Asia,ETF,51.36,17177.75,14601.08
+C002,P002,2f1e1bdc-1ada-4ed5-a5a7-535cad9f8e7c,2024-02-29,NVDA,Walker Group,Finance,Europe,Equity,29.68,4383.55,3726.02
+C002,P002,75a2e73f-37ca-4f41-adf0-9b5e64d3b79c,2024-03-31,AMZN,"Thompson, Barrett and Williams",Finance,Europe,Equity,29.31,13072.76,11111.84
+C002,P002,c05e2c15-5e8d-45b2-97a1-4fd5816dea3b,2024-03-31,GOOGL,Todd and Sons,Finance,North America,Bond,56.96,23167.2,19692.12
+C002,P002,9f15d32f-1985-4403-8318-9042f9dab1f2,2024-03-31,NVDA,"Harrison, Patrick and Vega",Technology,North America,ETF,17.39,5661.05,4811.89
+C002,P002,b38a8c81-31fd-4917-ada2-c875315b2b81,2024-04-30,MSFT,Heath-Brown,Finance,North America,ETF,29.97,10562.59,8978.2
+C002,P002,ba88d94c-8033-4090-ae29-566ca07a35b3,2024-04-30,AMZN,"Taylor, Hernandez and Mejia",Finance,Asia,ETF,28.13,5891.01,5007.36
+C002,P002,93a435c2-289e-41c5-9755-cf271c87f4e4,2024-04-30,NVDA,Adams LLC,Healthcare,Europe,ETF,65.46,22730.08,19320.57
+C002,P002,40fe52bb-5f34-4d27-992b-b450645157a9,2024-05-31,MSFT,"Freeman, Wilson and Dean",Technology,Europe,Equity,96.11,32466.8,27596.78
+C002,P002,f8e01d70-68ae-41aa-87ce-0370fbd34c22,2024-05-31,AMZN,"Grant, White and Eaton",Healthcare,North America,Equity,91.59,16262.86,13823.43
+C002,P002,5623abe0-f510-415f-8c68-c02f242e8562,2024-05-31,AMZN,Walker-Myers,Finance,North America,ETF,78.37,21257.88,18069.2
+C002,P002,136da3fd-31cb-49e0-89c3-e6c3d69e30ac,2024-06-30,NVDA,"Peterson, Charles and Wagner",Healthcare,North America,Equity,82.43,40047.86,34040.68
+C002,P002,917880be-d6c3-4978-ac87-b470a6a5c3d7,2024-06-30,MSFT,"Strickland, Smith and Banks",Healthcare,North America,ETF,36.4,14081.34,11969.14
+C002,P002,83391046-58ca-4647-b0da-8f7431e5ca8b,2024-06-30,AMZN,Williams Ltd,Healthcare,North America,Bond,83.3,17212.24,14630.4
+C002,P002,babecd4b-41ec-4636-992c-50c304a64039,2024-07-31,AAPL,"Brewer, Gonzalez and Nicholson",Healthcare,Europe,ETF,54.45,11437.2,9721.62
+C002,P002,46440244-5948-4eb1-933a-57cdfb58ceb2,2024-07-31,AMZN,Walters-Hanson,Technology,Asia,Bond,45.7,4810.82,4089.2
+C002,P002,27d35d65-4965-4573-b55a-d9e53a1e348c,2024-07-31,GOOGL,Gaines LLC,Technology,Europe,ETF,41.41,16376.3,13919.85
+C002,P002,34010ee8-340e-437e-9731-dcfb448fb788,2024-08-31,MSFT,"Arellano, Ramirez and Miller",Healthcare,Asia,Bond,42.63,6714.72,5707.51
+C002,P002,3b1164d8-84c9-4ef2-85c6-8a69f913d9a9,2024-08-31,MSFT,"Bates, Prince and Johnson",Healthcare,Europe,Equity,90.91,42638.26,36242.52
+C002,P002,4594e918-1572-4bc1-851c-698dfd3ab876,2024-08-31,AAPL,"Johnson, Gonzalez and Blake",Technology,Europe,ETF,62.94,28888.47,24555.2
+C002,P002,d93dbb69-6a1a-40e8-9930-c16cf5057c9b,2024-09-30,NVDA,"Jensen, Holmes and Martinez",Technology,North America,Bond,67.65,11925.92,10137.03
+C002,P002,79eed117-5c0c-4523-bd91-3cfa4aa8e04c,2024-09-30,MSFT,Sanders-Madden,Healthcare,North America,Bond,58.01,12273.35,10432.34
+C002,P002,12e58240-33c7-48e5-8f69-51c6ac1ba669,2024-09-30,AAPL,Williams-Morris,Technology,North America,Equity,26.89,12688.1,10784.89
+C002,P002,2468ecf6-0b63-4792-b407-1a298c5df949,2024-10-31,MSFT,"Lin, Cruz and Shepherd",Healthcare,Europe,Equity,63.0,29480.11,25058.09
+C002,P002,61d80619-666b-4a03-b8e5-12915ac6d39f,2024-10-31,AMZN,Juarez-Mckinney,Finance,Europe,Bond,98.15,21152.24,17979.4
+C002,P002,3bdf770f-efb0-439e-becb-471ea9931720,2024-10-31,GOOGL,Young PLC,Finance,North America,ETF,25.4,5386.9,4578.87
+C002,P002,6d068dca-a720-4598-b94e-3eb0dbc8eb0d,2024-11-30,MSFT,Miller Ltd,Technology,Europe,Equity,68.23,31278.93,26587.09
+C002,P002,4d065b40-2469-48a7-afa2-73051d40c2d2,2024-11-30,AMZN,Bowers Inc,Finance,Europe,Bond,37.54,11015.35,9363.05
+C002,P002,cea5b203-58ec-4021-9537-2ec0c95727b3,2024-11-30,GOOGL,Smith LLC,Healthcare,North America,ETF,31.57,6131.06,5211.4
+C002,P002,39e076d1-b9e1-476f-b236-ccd8f2975ea2,2024-12-31,NVDA,Taylor Group,Finance,North America,Bond,60.5,23994.45,20395.28
+C002,P002,cade6654-2303-4354-9437-20e6f4eae3f3,2024-12-31,AMZN,Harris LLC,Healthcare,Europe,Equity,42.12,6192.34,5263.49
+C002,P002,bc16b0be-cf78-4f32-b99d-1d0ef81cd707,2024-12-31,MSFT,Gray and Sons,Finance,North America,ETF,74.83,9050.82,7693.2
+C003,P003,d23ee16e-c3ac-47a0-b20b-fed2a7813efe,2020-01-31,NVDA,Smith PLC,Healthcare,Asia,Equity,32.89,3403.73,2893.17
+C003,P003,9aad3f21-4ffd-40b0-afaf-c815e2fed34e,2020-01-31,NVDA,"Curtis, Cook and Drake",Technology,Europe,Bond,11.94,5645.84,4798.96
+C003,P003,cdea4a09-22fd-421e-94a9-32c6ac234896,2020-01-31,AMZN,Lopez-Brewer,Healthcare,North America,ETF,81.7,39837.57,33861.93
+C003,P003,45b56990-f53d-416a-875e-d7c31b0673aa,2020-02-29,GOOGL,Wright-Nicholson,Technology,Europe,Equity,42.0,16619.4,14126.49
+C003,P003,5519ced9-c0ba-48af-9372-b241eed76e3f,2020-02-29,MSFT,"Thomas, Castro and Smith",Finance,Europe,Bond,60.59,26718.91,22711.08
+C003,P003,5982fbcc-60a1-4f55-a622-beb203b699a4,2020-02-29,NVDA,"Williams, Leonard and Joseph",Healthcare,North America,ETF,82.04,33893.54,28809.51
+C003,P003,387155f7-f912-45b0-a467-e0ccc05e6618,2020-03-31,AMZN,Mitchell-Reid,Technology,North America,Bond,31.89,8718.99,7411.14
+C003,P003,6512511b-344f-44a3-aa0e-ff7e7b03f997,2020-03-31,GOOGL,Garcia-Murray,Healthcare,Asia,Bond,40.7,6423.89,5460.3
+C003,P003,2c95abc9-1430-4057-b18f-63da023e051a,2020-03-31,AAPL,Guerrero and Sons,Finance,North America,Equity,71.0,24259.02,20620.17
+C003,P003,7cfad607-cc4e-4288-bcc5-9212f90aca31,2020-04-30,NVDA,Oneill Group,Finance,Europe,Bond,62.44,11062.09,9402.78
+C003,P003,0a9f6b28-067b-4bb3-9b25-bc2e6e34f9c8,2020-04-30,AAPL,"Davis, Carr and Cochran",Finance,Asia,ETF,80.04,24864.97,21135.22
+C003,P003,bc8964e7-1e88-4140-a78d-225ade012b25,2020-04-30,NVDA,Carpenter-King,Finance,Asia,Bond,93.36,42574.0,36187.9
+C003,P003,ef906a11-f0a2-4c12-a2ae-528b1946bdf8,2020-05-31,MSFT,Palmer-Smith,Technology,North America,ETF,56.31,13062.62,11103.23
+C003,P003,dc1a390e-a145-4178-8fa5-76c06c1fdc4f,2020-05-31,GOOGL,Davis PLC,Finance,Asia,Bond,54.59,10653.43,9055.42
+C003,P003,8ab93100-e21b-4ee0-a65f-0111c8e5532c,2020-05-31,GOOGL,Benson-Wilkerson,Technology,Europe,Equity,53.03,13070.09,11109.58
+C003,P003,f01e5ef2-8280-41f8-b4e3-9ab11f17cf66,2020-06-30,GOOGL,"Lane, Parsons and House",Healthcare,Asia,Bond,61.97,17749.49,15087.07
+C003,P003,851b4442-51f3-472f-a408-d256f8a35b28,2020-06-30,GOOGL,"Lang, Smith and Chavez",Finance,Asia,Bond,12.8,3525.83,2996.96
+C003,P003,6142a7ea-7abc-49e9-8d5b-d7e23d596bf4,2020-06-30,MSFT,"Hayes, Chambers and Erickson",Finance,North America,ETF,96.84,25595.18,21755.9
+C003,P003,f43ee7d0-26ea-4fc5-bbfd-7cab3e57fd1d,2020-07-31,NVDA,Stone and Sons,Finance,North America,ETF,12.35,5621.36,4778.15
+C003,P003,59d33b93-b457-4009-9caa-0f0e8183d32d,2020-07-31,MSFT,"Ryan, Harris and Higgins",Technology,Europe,Bond,56.94,8325.16,7076.39
+C003,P003,dd74909f-fa71-463f-a405-cfcf4518e4a0,2020-07-31,MSFT,Pratt-Henderson,Technology,Europe,Equity,72.41,30175.74,25649.38
+C003,P003,db0dd9ed-64ea-42b7-8bc0-3bd54d5ad332,2020-08-31,AAPL,Simmons-Williams,Finance,North America,ETF,77.97,16382.56,13925.17
+C003,P003,70adcb7f-1dd8-4db9-a856-766db4b53155,2020-08-31,MSFT,"Green, Wright and Gomez",Technology,North America,Equity,60.42,24829.0,21104.65
+C003,P003,78c854f6-2416-44be-9263-c37093cdb23d,2020-08-31,NVDA,"Stephens, Hernandez and Gill",Technology,North America,Bond,74.04,10952.9,9309.97
+C003,P003,005f7715-f37e-4c31-b187-643ddf833596,2020-09-30,GOOGL,"Thomas, Hart and Hill",Technology,Europe,Equity,97.44,23988.19,20389.96
+C003,P003,e69f52b5-55e3-45bf-a9ae-b127c5428a86,2020-09-30,AMZN,Coleman-Williams,Healthcare,Europe,ETF,28.23,5283.88,4491.3
+C003,P003,7877c681-f88d-47e3-9701-2e3403c8c196,2020-09-30,GOOGL,"Hoffman, Walters and Richards",Healthcare,North America,ETF,38.93,4253.49,3615.47
+C003,P003,9da8bbc7-c0dd-4686-afea-5aa2d648fb0f,2020-10-31,NVDA,Sparks-Fleming,Technology,Asia,Equity,29.18,9156.85,7783.32
+C003,P003,6a6e7c0d-11cd-4c90-9c79-cfda8b7931de,2020-10-31,NVDA,Rocha-Holmes,Technology,Asia,Equity,35.01,9987.32,8489.22
+C003,P003,1646969f-b3d0-4d6f-aa87-ba6d2f4dfef1,2020-10-31,MSFT,Gutierrez-Williams,Healthcare,North America,ETF,96.97,46010.21,39108.68
+C003,P003,6bbee5be-e0a6-4cd4-9704-86f7518eea93,2020-11-30,MSFT,Brady Group,Finance,Europe,ETF,18.89,5375.03,4568.78
+C003,P003,35d31371-276a-4cd4-9f68-aabd93eb4ee0,2020-11-30,MSFT,Hudson Group,Healthcare,Europe,Equity,62.68,9099.65,7734.7
+C003,P003,71688a6b-4e41-4288-a62c-fb8670739e76,2020-11-30,AMZN,Taylor LLC,Technology,Asia,Bond,94.14,21825.76,18551.89
+C003,P003,0d058e28-a63a-4888-a1f8-cfc042e3910c,2020-12-31,GOOGL,Lee PLC,Technology,North America,Bond,12.79,2028.97,1724.63
+C003,P003,b8a4ad6f-a198-4c32-aa5e-6529089683a4,2020-12-31,AMZN,Campbell Inc,Finance,Europe,Equity,77.66,14528.38,12349.12
+C003,P003,528c1110-681b-454e-9c6a-675d6c1ead64,2020-12-31,NVDA,"Watkins, Ford and Camacho",Technology,North America,Bond,10.69,1954.4,1661.24
+C003,P003,31b4c20f-c7d5-4add-872f-b7710213c243,2021-01-31,MSFT,"Stewart, Johnson and Paul",Healthcare,Asia,ETF,73.71,32230.34,27395.79
+C003,P003,296d6644-96a1-400a-a477-2558be520285,2021-01-31,NVDA,Reyes PLC,Finance,Asia,ETF,39.32,3936.0,3345.6
+C003,P003,06b6f441-5b8b-4995-a241-e664c957a626,2021-01-31,AMZN,Glover LLC,Technology,North America,ETF,18.2,6197.72,5268.06
+C003,P003,d723a639-d85a-482f-b705-e10eb2bb037e,2021-02-28,GOOGL,Leblanc-Hampton,Technology,North America,Bond,89.66,38873.49,33042.46
+C003,P003,95ae1be7-cf54-4764-978e-019ae3c2dc7d,2021-02-28,MSFT,"Walker, Parker and Holmes",Healthcare,Asia,Bond,72.64,18175.89,15449.5
+C003,P003,35c10803-09b9-4c88-8a95-ff42b9f18119,2021-02-28,NVDA,"Thomas, Blake and Simpson",Technology,North America,Equity,78.27,26583.48,22595.96
+C003,P003,5cf6615c-5523-46d0-9ac9-648827b8cd5e,2021-03-31,NVDA,"Berry, Schroeder and Weaver",Finance,Europe,Bond,97.56,40424.97,34361.22
+C003,P003,7daf7bb8-3c1e-46b9-8379-9669bd79bf5c,2021-03-31,AAPL,Bauer Group,Finance,Europe,Equity,39.3,13848.34,11771.09
+C003,P003,8b4c74fe-b6af-49a8-b9be-39c1e8835b02,2021-03-31,NVDA,Duarte-Jones,Healthcare,North America,ETF,78.05,25541.0,21709.85
+C003,P003,349073e8-f120-43ea-a8d2-e77f484e377a,2021-04-30,GOOGL,Alvarez Group,Technology,Europe,Bond,58.32,19122.24,16253.9
+C003,P003,59e9351b-136a-4e44-9dec-271fbf8c7513,2021-04-30,MSFT,Holland-Spencer,Technology,Europe,Equity,87.06,14303.51,12157.98
+C003,P003,126e42dd-6800-4419-822a-085dec297e1c,2021-04-30,GOOGL,"Smith, Fitzgerald and Hansen",Finance,North America,ETF,86.49,10742.15,9130.83
+C003,P003,87bd7767-2e87-4bba-9948-222754eeb9b6,2021-05-31,AMZN,Kidd-Johnson,Finance,North America,ETF,81.89,31363.63,26659.09
+C003,P003,9ea6cf81-0620-4262-842a-cb9248837a84,2021-05-31,NVDA,Young LLC,Technology,Europe,Bond,67.96,21445.92,18229.03
+C003,P003,59fe625b-15f4-45ca-ab3e-ab28f825d3a0,2021-05-31,MSFT,Gill-Randolph,Healthcare,North America,Bond,15.28,4181.41,3554.19
+C003,P003,d24bf908-444a-45f9-82b9-cbea3e3829f1,2021-06-30,NVDA,"Stafford, Vega and Young",Healthcare,North America,Equity,56.83,28291.63,24047.89
+C003,P003,51615abb-9cc5-4cef-9c0d-f9f0e678a410,2021-06-30,NVDA,"Reynolds, Miller and Griffith",Technology,Asia,ETF,90.36,21702.1,18446.78
+C003,P003,bb65339b-743b-4fde-bf31-7f165f582bf5,2021-06-30,AMZN,Woods-Blake,Technology,Europe,Bond,15.85,5268.65,4478.36
+C003,P003,5a076ce8-ef49-479e-b297-af5098d4b1e0,2021-07-31,MSFT,Cooper Group,Healthcare,Europe,ETF,91.6,31911.58,27124.85
+C003,P003,a346b3b1-d61c-47b6-8a61-dbf1776a1631,2021-07-31,GOOGL,Smith Group,Technology,North America,ETF,60.88,22649.83,19252.36
+C003,P003,81019bcc-016e-4798-962d-fec3a144d14d,2021-07-31,MSFT,Tran-Williams,Finance,Asia,Equity,89.26,19080.86,16218.73
+C003,P003,bb2c8f86-190c-40e5-b61d-2ab51801bf4a,2021-08-31,AMZN,"Sanchez, Liu and Weaver",Finance,Asia,Equity,18.44,3008.25,2557.01
+C003,P003,0fbfe3d4-cc2b-4671-877b-c7f66ff84714,2021-08-31,AMZN,"Garcia, Bailey and Gallagher",Healthcare,Asia,Equity,87.75,9461.71,8042.45
+C003,P003,48231aed-03d4-4569-92d8-abec494411de,2021-08-31,NVDA,Matthews Inc,Finance,North America,ETF,19.79,8654.73,7356.52
+C003,P003,3f17752c-d493-4674-ab8d-e0ff04c71fb6,2021-09-30,MSFT,Reed-Craig,Finance,Europe,ETF,94.98,14498.89,12324.06
+C003,P003,39f7f9be-81b6-483c-b0a7-72bd37bd7e01,2021-09-30,GOOGL,"Santiago, Johnson and Allen",Technology,Europe,ETF,79.04,31035.74,26380.38
+C003,P003,d554733b-424e-4695-9e29-f3bf7ea20897,2021-09-30,MSFT,"Smith, Hurley and Allen",Technology,Asia,Bond,39.0,11427.91,9713.72
+C003,P003,48d385a5-2bdb-4998-88a4-45899709d99f,2021-10-31,GOOGL,Ochoa PLC,Finance,North America,Bond,49.51,12360.88,10506.75
+C003,P003,abf60db0-427b-497f-b8ed-28b8c2485097,2021-10-31,AAPL,"Walker, Sims and Silva",Healthcare,Asia,Equity,16.78,5274.39,4483.23
+C003,P003,44c1fc54-c4c1-459a-9445-798372a69ae1,2021-10-31,AMZN,Price-Hess,Technology,Asia,Bond,62.68,16785.91,14268.02
+C003,P003,20cf39c0-912c-41aa-a4a9-e70f23f46d7a,2021-11-30,AMZN,"Brewer, Nunez and Abbott",Healthcare,Asia,Equity,30.14,9303.03,7907.58
+C003,P003,2e321e60-1627-4e48-be6e-1d533c01d961,2021-11-30,MSFT,Todd-Rowe,Finance,Europe,Bond,46.4,14395.5,12236.18
+C003,P003,c8dcf6cd-0b7b-45b2-b45e-8403902e5e8d,2021-11-30,AMZN,"Brown, Sutton and Sosa",Healthcare,Europe,Bond,56.1,8613.15,7321.17
+C003,P003,fa05a07a-1394-4e63-b06d-70005e675a27,2021-12-31,GOOGL,Warner Inc,Healthcare,Asia,Bond,76.19,26523.21,22544.73
+C003,P003,aef25503-187b-425c-a2d7-aa34c050599a,2021-12-31,MSFT,Taylor LLC,Technology,North America,ETF,79.78,20261.77,17222.5
+C003,P003,c999a56c-dda3-4e17-a6f9-61461782bac8,2021-12-31,GOOGL,"Ferguson, Ochoa and Lyons",Technology,Asia,Equity,80.67,24354.76,20701.55
+C003,P003,4fec7afa-6022-416f-b806-ebca413092fc,2022-01-31,MSFT,"Parker, Douglas and Herrera",Finance,North America,Equity,11.15,4821.31,4098.12
+C003,P003,e5309f74-200c-4613-904f-eeb8f1d55878,2022-01-31,AAPL,"Conrad, Fowler and Hogan",Finance,Asia,ETF,46.01,17181.24,14604.05
+C003,P003,e676ca37-6ba2-44b8-971d-9abafb9cc802,2022-01-31,AMZN,Lee Inc,Finance,Asia,Equity,21.95,5882.88,5000.45
+C003,P003,590ed3de-be51-4f35-98f6-349cd8328109,2022-02-28,MSFT,"Scott, Hardin and Shannon",Technology,North America,ETF,67.22,8390.89,7132.25
+C003,P003,40d26fc6-d6cd-4014-932f-a292fc103700,2022-02-28,AMZN,Brown Group,Technology,Asia,ETF,67.35,22334.45,18984.28
+C003,P003,72e1f868-39fc-403a-a3a7-d8101cddcf6b,2022-02-28,AMZN,Bennett-Moyer,Finance,Asia,ETF,15.35,3001.43,2551.22
+C003,P003,dc0e5d4f-b0e8-447e-ac0a-dde23c0bb4aa,2022-03-31,MSFT,Cummings-Williams,Healthcare,North America,Equity,25.55,12208.64,10377.34
+C003,P003,e085a8fd-27f5-4087-80eb-b1fa349ad29c,2022-03-31,AMZN,"Moran, Cruz and Clark",Finance,Europe,Equity,78.81,9958.03,8464.32
+C003,P003,8ccaed32-86de-45ce-bbb5-cdb04e5293f0,2022-03-31,AAPL,Wilson Ltd,Finance,Asia,Equity,12.4,2367.86,2012.68
+C003,P003,8b8f675d-743b-4b42-a6ba-8e89ddfc9233,2022-04-30,AAPL,Gibson-Phillips,Finance,Asia,Equity,42.44,5409.93,4598.44
+C003,P003,8a7c8389-5b6a-4109-961f-ae013d2022a9,2022-04-30,MSFT,"Jackson, Ryan and Davis",Finance,North America,Equity,26.86,12544.16,10662.53
+C003,P003,952a25a2-334f-4024-8443-24be0e30a7e7,2022-04-30,AAPL,"Ward, Kelly and Mitchell",Technology,North America,ETF,47.97,18698.54,15893.76
+C003,P003,918b48c4-588a-4eec-874c-e577a49661db,2022-05-31,NVDA,Freeman Ltd,Technology,North America,Equity,29.14,7397.36,6287.75
+C003,P003,875fab0c-dbb0-4fab-8f34-4cf152caaaa4,2022-05-31,MSFT,Miles LLC,Healthcare,North America,Bond,96.66,28645.14,24348.37
+C003,P003,2bc75ee8-e56f-4200-ba16-4283cb0c8e8f,2022-05-31,AMZN,"Roach, Barrera and Garcia",Healthcare,Europe,Equity,36.06,3924.08,3335.46
+C003,P003,7530339a-1d83-4846-b662-0acd5a30db4c,2022-06-30,MSFT,"Larson, Middleton and Page",Healthcare,North America,Equity,54.16,20074.89,17063.65
+C003,P003,e57d4bbc-5894-4a26-93b1-16b64fb6d918,2022-06-30,NVDA,Owen-Howard,Finance,Asia,ETF,66.04,11661.21,9912.03
+C003,P003,faaee938-fdba-4745-b03c-112fb031b693,2022-06-30,AMZN,Mcpherson Ltd,Technology,North America,Equity,60.54,10782.22,9164.88
+C003,P003,0ce4d9e5-44e2-4d75-a3ed-26b37b293f18,2022-07-31,AAPL,"Valenzuela, Mccoy and Nash",Technology,North America,Bond,35.61,10246.75,8709.74
+C003,P003,2aec00d2-ec53-4b6e-bb81-be0ce180f66e,2022-07-31,AAPL,Solis-Jarvis,Healthcare,Europe,Bond,24.19,8465.83,7195.95
+C003,P003,75ae22dc-c414-4737-8e98-1df7746f9523,2022-07-31,AAPL,"West, Weeks and Sparks",Technology,Europe,Bond,60.06,20295.23,17250.94
+C003,P003,cbc0ddba-34f6-46d2-a701-0be002f8e4f3,2022-08-31,AMZN,Cunningham-Cruz,Healthcare,Europe,ETF,12.12,1733.04,1473.08
+C003,P003,5600b3e9-6caa-4034-a896-01c61caef6e2,2022-08-31,AMZN,Reynolds-Paul,Healthcare,Asia,Equity,48.34,14115.42,11998.1
+C003,P003,4b5fd4ce-62c0-4f6b-8429-70c4382d6a06,2022-08-31,AAPL,Cunningham-Lee,Technology,Asia,Bond,46.82,9373.9,7967.81
+C003,P003,13736b42-458a-4429-ad84-8b13036c81f5,2022-09-30,GOOGL,"Johnson, White and Woods",Finance,Europe,Equity,21.0,2283.51,1940.99
+C003,P003,c30361a4-05bd-4361-bc2e-381d4df94a4b,2022-09-30,MSFT,"Gonzalez, Moore and Finley",Finance,Asia,ETF,42.32,13620.15,11577.13
+C003,P003,3fbeccc2-8f08-42c6-a42f-21f8da478b36,2022-09-30,MSFT,"Clayton, Bryant and Jones",Healthcare,Europe,Bond,35.36,5309.6,4513.16
+C003,P003,29f44a6a-a4d8-466c-b712-49adb1c9fc0a,2022-10-31,AAPL,Brady-Sanchez,Healthcare,Asia,Bond,21.68,7428.91,6314.57
+C003,P003,9110871d-4c9d-4695-bedd-1bcccb70e265,2022-10-31,GOOGL,Kennedy Group,Finance,Asia,Bond,64.9,31102.87,26437.44
+C003,P003,10b18d16-5fc6-414e-a31a-ccefd9c37204,2022-10-31,MSFT,"Johnson, Mckay and Crane",Technology,North America,Equity,42.17,6081.77,5169.5
+C003,P003,33cc251b-8fcf-42e6-959b-2ebd93cf570e,2022-11-30,MSFT,Young PLC,Finance,Europe,ETF,77.01,8146.89,6924.86
+C003,P003,b5cbcb98-587a-4317-aca3-e36ac7a54ecd,2022-11-30,GOOGL,Hamilton-Yu,Technology,North America,ETF,95.8,15158.5,12884.72
+C003,P003,72034e7a-ffce-4285-8a9f-f44c80114173,2022-11-30,NVDA,Hendricks-Bailey,Technology,Asia,Equity,15.14,4669.75,3969.28
+C003,P003,b108a658-2281-491c-9236-d339efe81f9e,2022-12-31,MSFT,Fitzpatrick-Fernandez,Healthcare,North America,Bond,98.75,20284.87,17242.14
+C003,P003,e9a4da27-105e-4c31-8acd-3b8fc5faec23,2022-12-31,AMZN,Gray-Riley,Technology,Europe,Bond,71.72,22410.3,19048.76
+C003,P003,3ff0221d-6f77-4007-9d6a-77a87b0d0eba,2022-12-31,NVDA,"Lopez, Willis and Foster",Healthcare,North America,Bond,38.88,19078.17,16216.45
+C003,P003,16fc82ba-e3e3-4d34-903c-64c4812593c8,2023-01-31,AAPL,Graham-Frazier,Finance,Europe,Equity,25.13,7537.79,6407.12
+C003,P003,29a93540-d430-4c5a-9a66-2cf46cc46ace,2023-01-31,MSFT,Kidd LLC,Technology,North America,Equity,63.41,10457.34,8888.74
+C003,P003,94d5f6ae-889a-45ae-903d-3ef1403b787d,2023-01-31,AMZN,Weaver LLC,Finance,North America,Bond,29.85,11594.38,9855.23
+C003,P003,e50c1b53-284a-41f4-b660-8b1410e81e67,2023-02-28,NVDA,Ellis LLC,Healthcare,Europe,ETF,35.26,10621.61,9028.37
+C003,P003,9e6246af-ee0e-4a55-9a0a-9b15a59e4ba3,2023-02-28,GOOGL,Mcguire PLC,Technology,North America,ETF,51.22,17944.52,15252.84
+C003,P003,d060ee09-9286-4d87-8054-6f352258050e,2023-02-28,AAPL,Paul and Sons,Technology,North America,Bond,37.42,16041.53,13635.3
+C003,P003,44cb903d-80dd-4a96-b528-9bfed053d7a6,2023-03-31,AMZN,"Lane, Thomas and Dunn",Technology,Europe,Equity,77.8,10543.04,8961.58
+C003,P003,0f5af1ce-8030-47db-b730-9f5e5d7a8718,2023-03-31,GOOGL,King PLC,Healthcare,Asia,Equity,77.05,36137.73,30717.07
+C003,P003,932001b5-a1cd-4770-8cba-88f47778bb0f,2023-03-31,NVDA,Zimmerman-Gonzalez,Finance,Asia,Equity,31.62,15638.01,13292.31
+C003,P003,df9924c5-0742-47bb-9a3b-123a057f6be3,2023-04-30,AMZN,Wallace-Dillon,Finance,Asia,ETF,42.35,11636.21,9890.78
+C003,P003,802d14bf-322f-404f-87f8-22a5e75d5ee9,2023-04-30,MSFT,Lucas LLC,Healthcare,Europe,Equity,17.01,3710.28,3153.74
+C003,P003,f8664a52-bee7-4cf0-a0f8-12cabf7e20e9,2023-04-30,NVDA,French-Moore,Finance,Asia,ETF,78.49,33970.47,28874.9
+C003,P003,61b9275f-ddba-4683-ab01-610706d1b86c,2023-05-31,AAPL,Smith-Orr,Healthcare,Asia,Bond,65.39,31487.87,26764.69
+C003,P003,b47de2e9-a764-4308-8e12-fa0c70474fb1,2023-05-31,AAPL,Williams-Allen,Healthcare,Asia,Bond,31.7,3220.95,2737.81
+C003,P003,3a641cb0-3ece-4f69-92f4-9fb45d624bee,2023-05-31,NVDA,Snyder-Coleman,Finance,Europe,ETF,36.52,14497.53,12322.9
+C003,P003,5606b850-ad94-4e83-a2d5-f0f073ab12af,2023-06-30,NVDA,Freeman and Sons,Healthcare,Europe,Bond,62.68,10818.78,9195.96
+C003,P003,2866a1a1-b6ab-4522-8e35-875758b7768e,2023-06-30,GOOGL,"Rodriguez, Lang and Moore",Technology,North America,Equity,35.18,15456.57,13138.08
+C003,P003,4b6fdb20-381b-4628-aee6-76799e915320,2023-06-30,AMZN,"Hernandez, Wright and Garza",Finance,Asia,Equity,35.94,13723.13,11664.66
+C003,P003,e01f3910-3a57-4d38-a985-6327fd28a6ab,2023-07-31,GOOGL,Smith-Austin,Technology,Europe,ETF,36.58,6252.68,5314.77
+C003,P003,3fc927f8-ffc6-459a-af74-2ff924a649cd,2023-07-31,GOOGL,Davis-Mcdonald,Technology,Europe,ETF,49.88,23205.22,19724.44
+C003,P003,58cbf8e7-4df4-40dc-98a8-9d4ee5deb35b,2023-07-31,AAPL,"Mccarthy, Jones and Sutton",Technology,Asia,Bond,63.6,8150.17,6927.64
+C003,P003,188b2733-b0f6-460e-b1db-41dad1e9120b,2023-08-31,AAPL,"Ball, Simpson and Dougherty",Finance,Asia,ETF,26.27,8550.93,7268.29
+C003,P003,75003078-4398-416c-b4b0-2762e3861306,2023-08-31,GOOGL,Harrison Inc,Technology,North America,Equity,98.85,39794.39,33825.23
+C003,P003,3cecaeb8-c243-4447-ba65-9cf3f378e5fb,2023-08-31,NVDA,Fernandez LLC,Finance,Europe,ETF,76.79,17102.73,14537.32
+C003,P003,339a8975-74df-4c2f-9808-faa5c2a4a47c,2023-09-30,GOOGL,Clark PLC,Healthcare,North America,ETF,35.2,8373.88,7117.8
+C003,P003,49bd5333-c8ad-4a98-bcd9-f11cd5299641,2023-09-30,NVDA,Anderson Inc,Finance,Asia,ETF,47.02,8626.93,7332.89
+C003,P003,5330ae4a-f200-420d-883c-4e373a0145bb,2023-09-30,AMZN,"Harris, Johnson and Briggs",Healthcare,North America,ETF,69.68,25164.6,21389.91
+C003,P003,9e93ebb3-43ae-49ce-8172-0a5ed73ce5d7,2023-10-31,GOOGL,Warner-White,Technology,Europe,Equity,97.55,27830.17,23655.65
+C003,P003,f279c643-1ea0-4642-9089-f77b7e8eb758,2023-10-31,GOOGL,Murray-Collins,Finance,Europe,ETF,23.5,2804.74,2384.03
+C003,P003,0bf7270e-2dce-4fc6-be9c-70c733b6bf49,2023-10-31,MSFT,"Bennett, Rodriguez and Zamora",Technology,North America,ETF,10.94,3176.46,2699.99
+C003,P003,68b4d7ad-0e27-489e-bd62-ac9cdd824943,2023-11-30,AMZN,Pearson Inc,Finance,North America,Equity,76.51,33726.13,28667.21
+C003,P003,1f11692f-d131-4f55-8e2c-aa54cd24f36d,2023-11-30,AMZN,Long Ltd,Finance,Asia,Bond,41.0,16176.04,13749.63
+C003,P003,9423c615-6500-4d58-8a0d-3eff1ee97ba4,2023-11-30,NVDA,Turner PLC,Healthcare,Europe,ETF,88.39,21510.67,18284.07
+C003,P003,78289168-4f0d-4689-8e1d-cf2f1509ac4f,2023-12-31,AAPL,"Avery, Barnett and Ramos",Healthcare,North America,Equity,35.6,6618.15,5625.43
+C003,P003,264fc2a9-cdfe-46b3-909d-972a9ffed8c5,2023-12-31,GOOGL,Davis-Wilson,Finance,Asia,ETF,61.05,18580.56,15793.48
+C003,P003,7a002737-29b5-480a-89c3-2723d40988d1,2023-12-31,NVDA,Douglas-Walker,Finance,Europe,ETF,86.65,37238.4,31652.64
+C003,P003,3c04bbad-63b3-4b4a-a90e-7fa97fb910a5,2024-01-31,NVDA,Becker Ltd,Healthcare,North America,Equity,50.87,14752.27,12539.43
+C003,P003,6381eaae-9184-4813-8e53-01f5d5f90d10,2024-01-31,NVDA,Graham Ltd,Healthcare,Asia,Bond,67.12,29561.08,25126.92
+C003,P003,59320563-663b-4c9a-bdd9-b58a5f800795,2024-01-31,GOOGL,Smith-Calderon,Finance,Europe,Equity,67.74,15110.94,12844.3
+C003,P003,8c8d87e9-1f8d-4f49-a4a3-d61b6b5254ca,2024-02-29,GOOGL,"Davidson, Pratt and Estes",Healthcare,Europe,Equity,75.56,14151.79,12029.02
+C003,P003,63afc957-3018-4ef5-bbe6-42f0db0b2cdb,2024-02-29,AMZN,Russell-Boyd,Healthcare,Europe,Equity,77.34,34912.74,29675.83
+C003,P003,7f7d7c76-2525-4893-9170-2fbbf8058c45,2024-02-29,MSFT,Heath and Sons,Healthcare,Europe,Bond,95.34,42527.25,36148.16
+C003,P003,356d1655-5af4-4223-a534-f64af8317434,2024-03-31,AMZN,"Randall, Mann and Keller",Technology,North America,ETF,80.04,24451.6,20783.86
+C003,P003,d7b61783-c03c-49c2-9712-75ec268de5b1,2024-03-31,AAPL,"Williams, Farrell and Paul",Healthcare,Asia,Equity,45.69,22311.89,18965.11
+C003,P003,8bd1a4ab-f7c5-41b8-8353-c97c02ed595c,2024-03-31,GOOGL,Boyd-Murray,Healthcare,Europe,Bond,26.41,4162.43,3538.07
+C003,P003,859f5f51-d25d-46ab-bfb7-2b521a1fd139,2024-04-30,AMZN,Phillips and Sons,Finance,Asia,ETF,85.66,36776.37,31259.92
+C003,P003,edc6c7a4-5ac9-408e-adeb-912d5ea8f4c1,2024-04-30,NVDA,Chavez-Pineda,Finance,Asia,Equity,28.03,6247.18,5310.11
+C003,P003,739155a4-6fca-4d8f-bc2d-f25785bce13e,2024-04-30,MSFT,Baldwin-Jacobs,Finance,Asia,ETF,77.78,26621.55,22628.32
+C003,P003,c435d6a5-7251-4e16-8ea1-3e2046686f35,2024-05-31,MSFT,"Reed, Lee and Miller",Technology,Europe,ETF,28.53,11718.73,9960.92
+C003,P003,cb70874f-0180-4cf0-9889-30eeaeaf81c9,2024-05-31,NVDA,Martin-White,Finance,Asia,ETF,65.74,30792.95,26174.01
+C003,P003,2bc54a4e-e1d8-4ac6-ae8a-96c3c80ab7df,2024-05-31,NVDA,Davis-Maxwell,Healthcare,Europe,ETF,44.15,15862.33,13482.98
+C003,P003,7d64dbf7-f571-4a11-afbb-10020aae551f,2024-06-30,MSFT,Harrison Ltd,Healthcare,Asia,Equity,91.24,19594.52,16655.34
+C003,P003,33546c9d-c8de-4810-b7b1-6585aa73d11d,2024-06-30,AAPL,"Parsons, Perez and Mccarthy",Finance,North America,Bond,78.85,25844.09,21967.47
+C003,P003,6cf4930f-5983-4700-83d7-da7d34fc8cdd,2024-06-30,MSFT,Hughes Inc,Healthcare,North America,Bond,67.13,7040.13,5984.11
+C003,P003,71ddec19-1a7b-4f5a-ad07-3240d299559c,2024-07-31,NVDA,Higgins Group,Finance,North America,Equity,46.75,12488.43,10615.16
+C003,P003,d8302632-f5c6-44c1-85b1-1ac1786d523b,2024-07-31,MSFT,"Johnson, Brown and Moore",Finance,Asia,Equity,56.93,27712.57,23555.68
+C003,P003,03bacaa8-8687-4e09-94d7-f9e9b9356db4,2024-07-31,AAPL,Armstrong Ltd,Finance,Europe,Equity,12.29,4980.7,4233.59
+C003,P003,a6fa0648-d8c3-4977-97da-a64ea07b904c,2024-08-31,AAPL,Watkins-Foster,Technology,Europe,ETF,65.41,17604.62,14963.93
+C003,P003,96fe8c6e-75b7-4bc7-8e66-cab01e688965,2024-08-31,MSFT,Johnston LLC,Healthcare,North America,Bond,42.09,20391.33,17332.63
+C003,P003,b7e6eb81-fc32-4715-bcba-3f5b7ce7091c,2024-08-31,GOOGL,Payne Group,Healthcare,North America,ETF,51.38,20075.28,17063.99
+C003,P003,047608c5-b763-4e0e-bc7b-46c35e9c9505,2024-09-30,AAPL,Johnson-Simmons,Healthcare,Europe,Bond,77.98,15452.08,13134.27
+C003,P003,22089cb5-c518-4845-a53b-30c80e79cc12,2024-09-30,AAPL,Faulkner-Jimenez,Technology,Asia,Bond,60.98,29105.68,24739.83
+C003,P003,a612c90b-5d05-41c1-b412-8a9cd6b826e2,2024-09-30,MSFT,"Williams, Park and Ponce",Technology,Asia,Equity,76.12,12652.38,10754.52
+C003,P003,7235f3d9-fd81-4841-96e1-695390ba7fa8,2024-10-31,AMZN,"Brown, Crawford and Kelley",Technology,Asia,Bond,27.04,8159.98,6935.99
+C003,P003,5bb8a5e0-9351-430c-abdf-2e6be63890ae,2024-10-31,MSFT,Vasquez and Sons,Technology,Asia,Equity,19.0,8298.36,7053.6
+C003,P003,139bcd34-4b58-4304-b4a6-2493045126d4,2024-10-31,AMZN,Jackson-Clay,Healthcare,Europe,Bond,96.82,25124.59,21355.9
+C003,P003,b55e131f-dd43-49a1-917a-200d5f45ed7a,2024-11-30,MSFT,Serrano Ltd,Healthcare,Asia,Bond,54.0,16592.47,14103.6
+C003,P003,03f7ee43-04d8-44c0-a337-6f21f2b68e02,2024-11-30,MSFT,Stark Inc,Finance,Asia,Equity,54.32,11695.05,9940.79
+C003,P003,87a8bffe-2eda-46ef-aa37-06825c675c81,2024-11-30,AMZN,Arias Inc,Finance,Asia,Bond,23.41,7544.9,6413.17
+C003,P003,7113a925-2162-465e-a609-1606ea5ba541,2024-12-31,MSFT,Carter and Sons,Finance,North America,ETF,75.24,32773.98,27857.89
+C003,P003,fe2a869d-e8c5-4d24-bd1c-bb6d95009d14,2024-12-31,AAPL,Schneider-Young,Technology,Asia,ETF,35.08,5534.26,4704.12
+C003,P003,1754f959-edc4-4eff-8265-5cab1a6ac131,2024-12-31,MSFT,Hernandez Group,Technology,North America,Equity,78.0,23892.33,20308.48
+C004,P004,ff7cd488-d086-4b30-ba81-a06460f11a53,2020-01-31,MSFT,Taylor-Perkins,Finance,North America,Bond,53.33,11963.81,10169.24
+C004,P004,10301d8a-9717-46fc-8e03-1d55028c0f45,2020-01-31,AMZN,Ferguson and Sons,Healthcare,North America,ETF,47.82,15161.68,12887.43
+C004,P004,0b8b3d12-aabe-438f-ad5b-ca204730257a,2020-01-31,NVDA,"Brown, Manning and Perez",Technology,Asia,ETF,27.2,7153.75,6080.69
+C004,P004,822e0a35-e962-47a6-85f8-2fb9d3d24475,2020-02-29,GOOGL,Howard-Mcdonald,Technology,Europe,Bond,84.33,33623.02,28579.57
+C004,P004,001db65e-aee9-4412-a378-af534387a5a0,2020-02-29,NVDA,"Armstrong, Schwartz and Garcia",Technology,Asia,Equity,34.39,14752.39,12539.53
+C004,P004,36436d90-0844-448f-b6d8-86548f0aa5c7,2020-02-29,AAPL,Watson Inc,Technology,Europe,Bond,12.16,4098.68,3483.88
+C004,P004,f33ab363-138c-4391-bc35-28a9bc909297,2020-03-31,AMZN,Johnson Inc,Technology,North America,Equity,53.98,10012.18,8510.35
+C004,P004,968c6f78-6e2e-460e-bb47-fe886f50a7a1,2020-03-31,GOOGL,"Salas, Mcintosh and Smith",Healthcare,North America,ETF,63.16,12841.44,10915.22
+C004,P004,28b9440f-b6ae-49a7-bfa6-f2e8434e1c8a,2020-03-31,GOOGL,Reynolds-Erickson,Technology,Asia,Equity,50.76,13953.4,11860.39
+C004,P004,35d6debc-19b9-423c-b6af-f6cc888275cc,2020-04-30,MSFT,Charles Inc,Healthcare,North America,Equity,93.16,34287.85,29144.67
+C004,P004,e2077fa0-f99b-478c-9891-3c2c5debb475,2020-04-30,AMZN,"Pratt, Martinez and Gomez",Healthcare,Europe,Bond,28.88,10467.67,8897.52
+C004,P004,dbb218e3-e9bb-46f3-872c-a4edda39000b,2020-04-30,AAPL,Robinson and Sons,Finance,North America,Bond,36.59,4126.87,3507.84
+C004,P004,00d22123-a87c-4566-bf1d-cd3a7b73c555,2020-05-31,GOOGL,Gonzalez PLC,Technology,North America,Equity,38.41,13201.95,11221.66
+C004,P004,2a997988-8904-4c71-abe0-13ceb6904688,2020-05-31,GOOGL,Davis-Gray,Healthcare,North America,Bond,70.43,29987.04,25488.98
+C004,P004,97d77420-1ae0-421c-9ba9-88992d930892,2020-05-31,GOOGL,Dominguez PLC,Healthcare,Asia,Bond,69.91,14037.68,11932.03
+C004,P004,2a575265-47bd-4081-9389-2963e5267417,2020-06-30,AMZN,Friedman-Fuller,Technology,Europe,ETF,90.45,30214.68,25682.48
+C004,P004,554d96bb-abf8-4d0c-8bac-431241940f7a,2020-06-30,MSFT,Flores-Zimmerman,Technology,Europe,ETF,60.75,12142.81,10321.39
+C004,P004,5b3f5098-eb0a-4060-8fb3-1e2cc9c81d15,2020-06-30,AAPL,Harrison Inc,Healthcare,Europe,Equity,14.23,4612.19,3920.36
+C004,P004,d6d5f1a5-11f2-464c-a770-9e86e73db30b,2020-07-31,GOOGL,"Holloway, Smith and Moore",Finance,North America,Equity,20.06,8268.58,7028.29
+C004,P004,328d0618-7ec5-4a35-b7f7-96c9e5bde16f,2020-07-31,NVDA,Acosta and Sons,Technology,Europe,ETF,14.67,2379.36,2022.46
+C004,P004,c3be23f7-e2fc-4400-8823-27643d9f66ad,2020-07-31,MSFT,"Henderson, Robinson and Giles",Technology,North America,Bond,66.5,18230.16,15495.63
+C004,P004,28fbb386-ebdd-42f3-b98b-e20781f4a4dc,2020-08-31,AAPL,Reynolds-Oneill,Finance,North America,Bond,55.61,23247.65,19760.5
+C004,P004,558f768b-e81a-46ea-9a4d-c7f6f2268ee8,2020-08-31,NVDA,"Patterson, Maldonado and Duncan",Finance,North America,ETF,27.06,12793.31,10874.31
+C004,P004,135f9c7b-0c00-44e0-8eff-3ea717d07590,2020-08-31,AAPL,Floyd-Lozano,Healthcare,Europe,Bond,38.72,15161.97,12887.68
+C004,P004,8b9faa98-6703-445d-914c-4b01180e1374,2020-09-30,AMZN,"Graham, Anderson and Thomas",Healthcare,Asia,Bond,77.76,8976.01,7629.61
+C004,P004,bd7cea0b-1571-4ad1-9ccc-424201f2250f,2020-09-30,NVDA,Gomez Group,Healthcare,Europe,Bond,43.58,17544.11,14912.49
+C004,P004,3923ef9f-6792-4a29-b2cf-b9507ca1a067,2020-09-30,NVDA,Adams Inc,Finance,Europe,Bond,61.33,6701.41,5696.2
+C004,P004,3b2bb825-fe0c-4a7e-bf5e-5ae63ab516e2,2020-10-31,GOOGL,"Silva, Mcdonald and Reyes",Finance,Asia,Equity,32.78,11971.86,10176.08
+C004,P004,e1666322-322e-4e87-8bff-21d3824cabbb,2020-10-31,AAPL,Murphy LLC,Finance,Europe,ETF,45.73,16776.79,14260.27
+C004,P004,cd17dd04-71cf-4cd1-8f58-6366a057a3df,2020-10-31,AAPL,Short-Hancock,Healthcare,North America,Bond,54.34,19798.32,16828.57
+C004,P004,53cbdff0-8925-49b0-8c9c-104a0837d1eb,2020-11-30,NVDA,"Smith, Williams and Keller",Finance,North America,ETF,37.35,9152.99,7780.04
+C004,P004,cd48897d-ad02-4003-a354-10655abeb43b,2020-11-30,AAPL,Carson-Armstrong,Technology,Asia,ETF,96.0,10836.3,9210.85
+C004,P004,dac2e567-b059-4fe6-a0c0-6d143c88dc04,2020-11-30,AMZN,Adams-Graham,Technology,Asia,Equity,24.22,5841.67,4965.42
+C004,P004,3bb06fc7-05a9-4bd1-8705-4ebf59ede039,2020-12-31,MSFT,"Diaz, Haas and Moore",Healthcare,North America,Equity,70.46,15920.64,13532.55
+C004,P004,c3614e0e-8c16-48eb-a0a9-b838feb6b34e,2020-12-31,AMZN,Nunez-Gutierrez,Technology,Europe,Bond,36.61,4093.23,3479.25
+C004,P004,6dce6538-203e-4409-9c0d-d2ba15a3e5ae,2020-12-31,NVDA,Keith Group,Finance,Asia,Bond,29.51,13480.7,11458.6
+C004,P004,63723550-080e-410d-83da-60627d76c68d,2021-01-31,AMZN,Bailey-Smith,Technology,North America,ETF,39.23,14782.46,12565.09
+C004,P004,091ebe99-d302-4824-8e94-d638bfd9a657,2021-01-31,AMZN,"Martinez, Mills and Mills",Finance,Europe,Equity,52.49,8860.51,7531.44
+C004,P004,b432af59-6c42-4cb4-b67c-741cd160e05d,2021-01-31,AMZN,Kelly-Miles,Technology,North America,Equity,88.18,32438.91,27573.07
+C004,P004,446de976-0827-437d-88c7-dc7ae3ed0564,2021-02-28,NVDA,Ortega-Powell,Healthcare,Asia,ETF,22.83,4114.15,3497.03
+C004,P004,f4fa18cc-328c-430e-923e-2ff1dc84cdd1,2021-02-28,GOOGL,Freeman Group,Healthcare,Asia,ETF,38.61,15576.78,13240.26
+C004,P004,ec9a5e01-400b-4755-adf4-1b3f7cd198ec,2021-02-28,NVDA,Edwards Inc,Technology,Asia,Equity,96.9,34438.4,29272.64
+C004,P004,f1369628-bfc8-4e51-998c-c2fa9241a394,2021-03-31,MSFT,"Gonzalez, Mcdaniel and Santos",Finance,Europe,Equity,44.93,18043.17,15336.69
+C004,P004,7245cae5-fe5c-43c6-8719-92df5097b54e,2021-03-31,GOOGL,Lopez Inc,Finance,Europe,Equity,96.96,38213.61,32481.56
+C004,P004,f4746ae7-6bf5-4008-9851-e01c0ef741e8,2021-03-31,NVDA,Hall-Mitchell,Healthcare,Asia,ETF,56.87,10674.19,9073.06
+C004,P004,ff56ac08-19ca-48f2-b2ff-ffc91fd12332,2021-04-30,NVDA,Burke and Sons,Technology,Asia,Bond,43.16,18279.14,15537.27
+C004,P004,d514568d-7613-4e49-a594-c7680fca9c82,2021-04-30,AAPL,"Hodges, Carter and Hess",Healthcare,North America,Equity,39.2,8837.37,7511.76
+C004,P004,1a80afdc-5bca-4aad-b633-52f79282a6e5,2021-04-30,AAPL,"George, Ruiz and Bates",Technology,Europe,Equity,39.35,17145.69,14573.84
+C004,P004,aaee7651-1e20-46f5-b720-e3bcad5f5ed2,2021-05-31,AAPL,Galvan PLC,Finance,Asia,Equity,14.66,1480.64,1258.55
+C004,P004,f0bd9633-f644-4fbe-87d5-770f85f10c36,2021-05-31,NVDA,"Morrow, Proctor and Wallace",Finance,North America,Equity,44.2,18063.68,15354.13
+C004,P004,f9821a6c-69e0-4fe0-8410-0bc33438c143,2021-05-31,NVDA,Moore-Shepherd,Healthcare,North America,Equity,43.25,14738.65,12527.85
+C004,P004,05f51323-8ea3-4599-865f-d84147136baa,2021-06-30,AAPL,"Meyers, Mcdonald and Dodson",Healthcare,Europe,Bond,88.09,18462.16,15692.83
+C004,P004,14486d6a-c2bb-4af6-b498-d4ff94db0682,2021-06-30,AAPL,Warner-Powell,Technology,North America,ETF,34.64,14960.4,12716.34
+C004,P004,ac93cf11-8a89-490f-8faf-2b2d46ad0697,2021-06-30,AMZN,Wilson and Sons,Technology,North America,Bond,62.49,25861.73,21982.47
+C004,P004,b87ce678-97e5-4fbd-a6d7-3d3c99456623,2021-07-31,MSFT,Henry Ltd,Technology,Europe,Equity,36.61,12570.64,10685.04
+C004,P004,ed1a6cc2-392e-40d9-8d6c-7a125b794261,2021-07-31,NVDA,Ramirez-Castillo,Technology,Europe,ETF,98.27,16936.67,14396.17
+C004,P004,2650f01e-6a99-4b3a-ae07-931f209ceba6,2021-07-31,GOOGL,Galvan-Sutton,Finance,Europe,Equity,21.56,5979.31,5082.42
+C004,P004,020912f2-9c03-4566-b922-44d47015f6e7,2021-08-31,AMZN,Preston-Hampton,Finance,Europe,Equity,56.07,14505.18,12329.41
+C004,P004,b6f67fb9-1317-44d5-b967-642d889fa44d,2021-08-31,MSFT,"Arias, Hughes and Ryan",Finance,Asia,ETF,27.62,9459.79,8040.82
+C004,P004,37d3ea3f-499e-4f19-a1c6-af7a4ffb3d4b,2021-08-31,AMZN,Mayo Inc,Technology,Europe,ETF,38.87,17262.38,14673.02
+C004,P004,574f9636-f839-4a0b-a5ea-69f4ce64e3ec,2021-09-30,NVDA,"White, Maxwell and Nelson",Healthcare,Asia,ETF,31.62,8617.17,7324.59
+C004,P004,407460c3-af22-4d5e-ae9f-08b0ce408cdc,2021-09-30,MSFT,"Luna, Webb and Saunders",Finance,Asia,Equity,23.6,10844.34,9217.69
+C004,P004,3e2219ee-bb52-48b5-939d-63092b870c67,2021-09-30,MSFT,Berg Group,Technology,North America,Equity,69.73,10778.18,9161.46
+C004,P004,afc6207b-1eef-42be-a0e2-18b657ec2e10,2021-10-31,MSFT,"Meadows, Carrillo and Bartlett",Technology,North America,Bond,59.25,27591.31,23452.61
+C004,P004,9e9c5e1a-ce7c-4355-9a6d-c32a0cae7357,2021-10-31,AAPL,"Bryant, Miranda and Hooper",Healthcare,North America,Bond,96.47,36496.81,31022.29
+C004,P004,736e461c-848b-4e6a-8fde-86db121b14cd,2021-10-31,AMZN,"Mann, Martinez and Johnson",Technology,Asia,Equity,51.24,7193.41,6114.4
+C004,P004,83095a03-b14d-443e-b096-d88b014f087b,2021-11-30,MSFT,Allen Group,Healthcare,Asia,ETF,99.04,16768.04,14252.84
+C004,P004,0673e32d-68ee-4e2e-a997-ad8d94906950,2021-11-30,AAPL,"Powers, Todd and Paul",Finance,North America,ETF,61.6,14780.8,12563.68
+C004,P004,4bea4c2a-ab11-4509-9d2a-56d6d669af44,2021-11-30,MSFT,"Bryant, Evans and Ingram",Technology,North America,ETF,71.03,15858.87,13480.04
+C004,P004,fdd8212b-eaee-47ef-9688-8924dac4ec80,2021-12-31,AAPL,Williams-Walton,Finance,North America,Bond,41.23,16062.06,13652.75
+C004,P004,9c6c7172-4a6d-4920-9624-d684a18d00ac,2021-12-31,AMZN,"Mcclure, Morales and Frey",Healthcare,Europe,Bond,87.59,18377.7,15621.05
+C004,P004,64c8d1cb-fc19-49f7-a692-974ca77446d7,2021-12-31,GOOGL,"Dominguez, Ellis and Kelley",Healthcare,North America,Equity,97.22,15096.09,12831.68
+C004,P004,fdc71ecd-9a0f-4336-93c3-7d45053f7a05,2022-01-31,NVDA,Young Group,Finance,Asia,Bond,13.67,6726.18,5717.25
+C004,P004,7486621f-3aaf-4bf0-8ab0-d66673e734db,2022-01-31,MSFT,Walker-Young,Healthcare,North America,Bond,69.09,24920.24,21182.21
+C004,P004,8d73d4f7-31a9-4fc5-8d64-50d3a3b6a01c,2022-01-31,MSFT,Guerrero Group,Healthcare,North America,ETF,38.11,12378.32,10521.57
+C004,P004,4f2ddc19-7a3c-48d8-8d6f-ade6142a89ed,2022-02-28,AAPL,"Gamble, Miller and Gomez",Finance,North America,Bond,21.8,9290.48,7896.91
+C004,P004,f5b7f533-885d-4d0a-9ff0-b8c74f37bf2a,2022-02-28,MSFT,Hall PLC,Technology,North America,ETF,69.08,11885.38,10102.57
+C004,P004,4fb7d934-d69b-4125-87ed-602fde88a5a2,2022-02-28,NVDA,"Nelson, Brown and Miller",Finance,Europe,Equity,61.57,10053.68,8545.63
+C004,P004,d62d8b37-a3db-48e1-bc61-cf3aef0eb77e,2022-03-31,MSFT,Morris Group,Technology,North America,Equity,26.09,3990.64,3392.04
+C004,P004,cacc7f62-ded8-4a31-8b7e-32f9850e8836,2022-03-31,GOOGL,Brown-Bennett,Healthcare,North America,Bond,95.74,36515.47,31038.15
+C004,P004,a2212179-73c2-4068-812e-5fdadb003e60,2022-03-31,MSFT,Ryan Ltd,Finance,North America,Bond,77.42,26894.01,22859.91
+C004,P004,59db5cd2-cd3b-48d9-b7cf-07468b7bac2f,2022-04-30,MSFT,Lopez Ltd,Healthcare,Europe,Bond,41.59,12546.45,10664.48
+C004,P004,91804127-64ec-46c0-8312-0073145b2620,2022-04-30,AMZN,Clark Group,Finance,Asia,ETF,94.93,25035.9,21280.52
+C004,P004,f54eb8f2-5674-4a8b-a95d-3ec078b577e7,2022-04-30,MSFT,Rodriguez-Little,Technology,North America,Bond,38.42,14548.25,12366.01
+C004,P004,4a3e8990-6d16-4216-ab9d-e81ddd5aa8bd,2022-05-31,NVDA,Graves-Hayes,Healthcare,North America,Equity,79.05,36500.13,31025.11
+C004,P004,b65f8178-7488-450c-b5df-95ef4ee48c50,2022-05-31,GOOGL,Farmer Group,Finance,Asia,ETF,13.99,5979.76,5082.79
+C004,P004,f53e7261-e725-4cd3-ad97-d14bd08c6a2c,2022-05-31,AAPL,"Smith, Le and Edwards",Healthcare,Europe,Bond,30.82,14939.99,12698.99
+C004,P004,783d0686-888e-4b8f-9215-a95c03f23b8e,2022-06-30,AMZN,Davenport and Sons,Technology,Asia,Equity,19.41,3645.74,3098.88
+C004,P004,fa3c6279-061a-4398-a0be-5516602aed72,2022-06-30,NVDA,Garcia PLC,Technology,Europe,ETF,30.04,7176.31,6099.87
+C004,P004,cbba7237-162c-4e5d-a0b5-2d8c72d3ea16,2022-06-30,MSFT,Rodriguez PLC,Finance,Europe,Equity,92.09,34116.96,28999.41
+C004,P004,b3d9f629-28af-4fec-b1d9-66cbdaef2cb0,2022-07-31,AMZN,Martin and Sons,Healthcare,North America,ETF,60.27,10672.49,9071.62
+C004,P004,220269c9-1fe7-43f8-8d55-b816a7d8c460,2022-07-31,AMZN,"Miller, Taylor and Smith",Technology,Asia,Bond,22.08,4290.6,3647.01
+C004,P004,8974a1d7-f06d-4588-b4e8-7370ebac05e8,2022-07-31,GOOGL,Kelley-Fletcher,Technology,North America,Bond,54.36,26374.81,22418.59
+C004,P004,9c599abe-fd7c-4bba-8595-dc8d5db3cc0a,2022-08-31,AAPL,Cortez LLC,Technology,North America,Equity,17.67,3795.16,3225.89
+C004,P004,d62f590e-0d7c-440c-ac95-4c5954d13796,2022-08-31,MSFT,Coleman-Barrett,Technology,Asia,Bond,40.23,14615.57,12423.24
+C004,P004,ec8391d5-2a5f-420e-ac01-6cb96a57523a,2022-08-31,AMZN,"Schneider, Price and Rice",Healthcare,North America,ETF,20.73,7652.6,6504.71
+C004,P004,384201db-0c9d-4996-8e73-170666604aad,2022-09-30,GOOGL,Chung LLC,Healthcare,Europe,ETF,44.6,15526.94,13197.9
+C004,P004,d6723546-eaf4-4fca-ab2d-6cdf7c70bda2,2022-09-30,GOOGL,Lowe and Sons,Finance,Asia,Bond,45.24,18787.11,15969.05
+C004,P004,51d22e10-1bd6-4327-8474-fd6eb6e24f7f,2022-09-30,MSFT,Rios PLC,Healthcare,Europe,ETF,17.39,8409.61,7148.17
+C004,P004,f9d6ff26-f902-4dba-852c-18e1bbbac382,2022-10-31,AMZN,Boone Ltd,Finance,North America,Bond,58.02,10994.89,9345.66
+C004,P004,a495dce3-3937-4ca5-a2b7-b1afe3d2b67d,2022-10-31,GOOGL,"Knight, Johnson and Hamilton",Finance,North America,ETF,52.76,12822.67,10899.27
+C004,P004,99e6e355-d07e-4d01-9484-32f4ce30b943,2022-10-31,AAPL,"Martin, Harris and Ingram",Finance,Asia,Bond,38.45,17996.21,15296.78
+C004,P004,5eeabacd-daf2-4289-bf25-2c6499d4c210,2022-11-30,AMZN,Martin PLC,Technology,Asia,ETF,90.98,40819.08,34696.22
+C004,P004,c2a82b26-2b37-4fa1-918f-fb4eb0365392,2022-11-30,NVDA,Parker-Cooper,Technology,Europe,ETF,73.57,12087.4,10274.29
+C004,P004,f349f296-ecc3-4670-ac96-4592229ec566,2022-11-30,MSFT,"Ramos, Medina and Rivera",Technology,North America,ETF,46.05,20620.22,17527.19
+C004,P004,ee954f46-099a-4c87-8e37-3ae864a1e29e,2022-12-31,MSFT,Williams LLC,Healthcare,Asia,Bond,69.04,33906.39,28820.44
+C004,P004,5277e5bc-c5d2-40a7-adc6-5bb532606b51,2022-12-31,NVDA,"Baxter, Silva and Johnson",Finance,Asia,Equity,42.11,16100.56,13685.48
+C004,P004,7c482942-56f6-4377-9019-82ea6e85976c,2022-12-31,AMZN,"Chang, Parker and Weber",Technology,Europe,Bond,41.91,17503.52,14877.99
+C004,P004,435ecd43-fb42-48f9-aaba-8d08e7718447,2023-01-31,AAPL,Farley LLC,Healthcare,North America,Bond,51.57,9794.4,8325.24
+C004,P004,c3f3a9af-753c-4a31-91bc-c435f84cb770,2023-01-31,MSFT,"Roman, Dominguez and Strong",Technology,Europe,Bond,50.27,22107.26,18791.17
+C004,P004,83fa4625-87bb-4487-acbe-821d661e8249,2023-01-31,AMZN,Simpson-Perry,Technology,Europe,Equity,43.04,7117.2,6049.62
+C004,P004,6f615e65-c7ba-428a-ab0b-c1e2162ba219,2023-02-28,AAPL,"Lopez, Bates and Koch",Technology,Asia,Bond,67.75,29740.8,25279.68
+C004,P004,137a8a35-e62d-46d5-aa5c-6be852177003,2023-02-28,NVDA,"Patton, Heath and Shields",Finance,Europe,Equity,18.78,6440.37,5474.31
+C004,P004,afc8093f-ef17-411e-b6ec-b4e77e471584,2023-02-28,AMZN,Dudley-Bell,Finance,Asia,ETF,53.91,21009.06,17857.7
+C004,P004,1145e555-4baf-48f6-9688-8636dff7c639,2023-03-31,NVDA,Cordova PLC,Healthcare,North America,ETF,65.59,23701.42,20146.21
+C004,P004,f7d692da-a4e5-4c12-aeda-3547445616b7,2023-03-31,MSFT,Johnson and Sons,Healthcare,North America,Bond,47.91,20789.16,17670.79
+C004,P004,fbebb7f4-8e34-4526-84dc-5b9e2b914986,2023-03-31,GOOGL,"Bradshaw, Dyer and Ross",Technology,North America,ETF,46.59,15189.7,12911.25
+C004,P004,d016c781-2f65-4604-9730-62c483584c68,2023-04-30,MSFT,Hendricks-Simmons,Healthcare,Asia,ETF,59.95,10848.8,9221.48
+C004,P004,0fa29a36-5bd5-4ced-8276-0d56e39e8692,2023-04-30,AMZN,Leon-Hernandez,Technology,Asia,Equity,85.43,32364.37,27509.71
+C004,P004,ce0efe9f-3a6d-4dd0-a1d4-e2134ad0ec4e,2023-04-30,GOOGL,"Cunningham, Anderson and Terry",Finance,Europe,ETF,22.49,7410.44,6298.87
+C004,P004,56481a3c-0fe8-41a3-b429-64399af2adce,2023-05-31,MSFT,Rice and Sons,Healthcare,Asia,Equity,67.35,28444.87,24178.14
+C004,P004,d2f51fb3-e137-4916-bbb4-8660b3479949,2023-05-31,AMZN,Romero Ltd,Healthcare,North America,ETF,46.58,18321.44,15573.22
+C004,P004,43164486-145a-4eb9-ac84-673068e2f345,2023-05-31,MSFT,Walls-Moore,Technology,North America,ETF,33.26,14447.31,12280.21
+C004,P004,18f9153d-1a89-4b3e-b71d-cf883afbfd74,2023-06-30,NVDA,Rogers Group,Technology,Asia,ETF,22.35,9464.57,8044.89
+C004,P004,4d5bcae9-6ff7-45df-b845-7e7143d1756b,2023-06-30,AAPL,"Campos, Miller and Nguyen",Healthcare,Europe,ETF,20.41,6371.41,5415.7
+C004,P004,bd3ac3ae-ca9c-4003-9c04-966eaf686438,2023-06-30,GOOGL,Harris Inc,Healthcare,North America,Equity,61.85,13196.12,11216.7
+C004,P004,5b912840-ecc3-4074-91b9-b58710b87b06,2023-07-31,AAPL,Black LLC,Finance,Asia,ETF,80.6,37853.79,32175.72
+C004,P004,a33fdd97-5b9f-444e-8948-68fd2555ec9a,2023-07-31,MSFT,"Marquez, Gomez and Jimenez",Technology,Asia,ETF,88.17,30060.92,25551.78
+C004,P004,61b9e24d-f10c-4225-95ca-f1f5c907f7a5,2023-07-31,MSFT,"Curry, Hill and Jarvis",Finance,Asia,Bond,71.64,16711.15,14204.48
+C004,P004,e5d34a4b-fbce-4f9a-82b4-c278bd6932c8,2023-08-31,AAPL,Martin and Sons,Finance,Europe,Equity,80.71,23869.94,20289.45
+C004,P004,e927b0cb-ee0b-4168-9640-012a3148e094,2023-08-31,GOOGL,Bell-Irwin,Technology,Europe,ETF,60.65,16789.06,14270.7
+C004,P004,594ed6da-ffc3-4ed5-a908-3c9828ae052c,2023-08-31,MSFT,Ferrell Inc,Finance,Asia,Bond,64.22,20135.29,17115.0
+C004,P004,f17595bf-25a7-4db9-a24f-663f99c6b43d,2023-09-30,GOOGL,"Larson, Johnson and Torres",Finance,North America,Bond,26.33,5895.98,5011.59
+C004,P004,c1e57479-7d0a-49ac-9f4e-cff11b0c300f,2023-09-30,GOOGL,Berry Group,Technology,Europe,Equity,18.62,2097.46,1782.84
+C004,P004,4e239bee-2faf-49a7-9700-c5d15a52634b,2023-09-30,AAPL,Perez Inc,Finance,Asia,Bond,10.92,1320.88,1122.75
+C004,P004,11ca6e6a-8eec-4aa0-9a7d-c24b5f7221a8,2023-10-31,MSFT,Mcdonald-Meyer,Technology,Europe,Bond,63.65,19925.58,16936.74
+C004,P004,0725bee0-b635-4d7f-8760-fb2510c5bf0c,2023-10-31,GOOGL,Long Inc,Technology,Asia,Bond,26.84,5743.21,4881.73
+C004,P004,beec18ef-ae8a-4b41-9ecc-f6207666c47b,2023-10-31,AMZN,Mitchell-Jacobson,Technology,North America,Bond,95.01,27182.93,23105.49
+C004,P004,a2756e65-d1c5-4214-9900-acb3f5c20df8,2023-11-30,MSFT,Harper-Hill,Technology,Europe,Bond,61.02,23487.37,19964.26
+C004,P004,05fb64d8-a378-4681-bf25-95f052dc3e0b,2023-11-30,AMZN,Frank-Crawford,Healthcare,Europe,ETF,70.45,24651.72,20953.96
+C004,P004,b482206b-7f2a-4f29-b73d-4f9680a5c7fa,2023-11-30,MSFT,"Braun, Mccarty and Smith",Finance,Europe,Equity,64.09,26406.72,22445.71
+C004,P004,e5ef1656-7cfd-4b90-897b-762c0b44ba77,2023-12-31,AAPL,Moore-Robinson,Technology,Asia,Equity,70.95,31358.97,26655.13
+C004,P004,e0b7848a-a3d1-473b-a7e6-3920c3a24b09,2023-12-31,MSFT,Rivera Group,Healthcare,Asia,ETF,58.62,28188.29,23960.04
+C004,P004,67cef75f-daa9-4cf9-ae21-eef9760fd7fc,2023-12-31,MSFT,Turner-Sparks,Healthcare,North America,Equity,45.9,21958.28,18664.54
+C004,P004,474b9ac7-5bfc-4af7-98de-eba3a0b4207b,2024-01-31,AMZN,Peters-Garrett,Technology,Europe,ETF,53.47,22811.58,19389.84
+C004,P004,63975a44-0d31-4a93-b0f6-dd63f07e15d2,2024-01-31,AAPL,Garrett-Malone,Technology,Asia,Equity,14.26,6393.04,5434.09
+C004,P004,697ea7af-79ea-4cb0-9bb8-ca283cb84004,2024-01-31,MSFT,Hines Group,Technology,Europe,Bond,46.34,5757.81,4894.14
+C004,P004,e9063c78-1b83-4142-a990-1cd918475596,2024-02-29,GOOGL,Gonzalez LLC,Finance,Asia,Equity,57.42,17010.18,14458.65
+C004,P004,f9cf1625-0a3b-47b0-8df7-f55bd67bfa99,2024-02-29,AMZN,Palmer-Cole,Healthcare,Asia,Bond,47.88,6956.66,5913.16
+C004,P004,14180604-7d1c-4d21-a795-0748eba34d20,2024-02-29,NVDA,Elliott-Olson,Technology,Europe,ETF,32.43,9503.41,8077.9
+C004,P004,b79c4d95-092c-4d39-964b-9d51e15dc88e,2024-03-31,GOOGL,"Douglas, Brown and Berry",Healthcare,Europe,ETF,58.08,28227.7,23993.55
+C004,P004,912fa0ae-ddde-44b6-8d30-8010103c5806,2024-03-31,NVDA,Duncan PLC,Healthcare,Asia,ETF,46.2,9132.51,7762.63
+C004,P004,df09c16d-2b62-46f7-9c7b-c4a210ed6d85,2024-03-31,GOOGL,Mccoy Group,Healthcare,North America,Bond,85.43,19484.5,16561.83
+C004,P004,1736811a-aae0-4c07-85f7-d747e47dd3ee,2024-04-30,AMZN,"James, Lewis and Flowers",Finance,Asia,ETF,92.96,9304.96,7909.22
+C004,P004,492871b8-da19-47d7-bdc0-2af7a6afe1e0,2024-04-30,NVDA,Martinez-Hill,Technology,Europe,Equity,19.4,6774.1,5757.99
+C004,P004,4127dbe7-05f8-44a9-bb63-640c5f8419e7,2024-04-30,NVDA,Graves PLC,Finance,Asia,Bond,41.97,13794.41,11725.25
+C004,P004,a2a246ad-d4e6-4795-8a93-60ccf5ebc2a8,2024-05-31,NVDA,"Palmer, Stewart and Irwin",Technology,North America,Equity,27.62,8021.42,6818.2
+C004,P004,a08fd086-91af-428e-a287-caf39f3429c1,2024-05-31,AMZN,"Steele, Walker and West",Healthcare,North America,Bond,14.52,6024.66,5120.96
+C004,P004,6f458004-a66c-4cb0-a8a7-d907d1d802dc,2024-05-31,NVDA,"Allen, Morris and Crane",Healthcare,North America,Equity,81.14,14575.74,12389.38
+C004,P004,65cdabed-8beb-479f-b048-65ba0abc752d,2024-06-30,AAPL,Stephens-Hodge,Finance,Asia,ETF,83.03,24364.28,20709.64
+C004,P004,825ec193-6925-4296-86ab-ca4f1244d64a,2024-06-30,MSFT,Martinez-Nixon,Finance,Europe,Bond,41.6,9143.36,7771.86
+C004,P004,cfc6038d-1a6f-4a1a-8856-d7aa4f44ba83,2024-06-30,MSFT,"Henderson, Barton and Fisher",Healthcare,Europe,ETF,49.62,15046.44,12789.47
+C004,P004,7a23f580-86d0-4dd2-a86e-ade892488de4,2024-07-31,AAPL,Peters-Carter,Finance,North America,Bond,75.46,22132.36,18812.5
+C004,P004,368ff93e-3853-4b9b-9cea-f0870018828d,2024-07-31,MSFT,"Bean, Mullins and Lopez",Finance,North America,Equity,71.86,28211.83,23980.06
+C004,P004,ab1f31f8-1b1e-4252-a446-af0d87955f6a,2024-07-31,GOOGL,"Jones, Ingram and George",Finance,Asia,Equity,63.21,20755.45,17642.13
+C004,P004,bef70f55-95ad-40db-9781-44df62104285,2024-08-31,MSFT,"Sloan, Gibbs and White",Technology,Europe,Equity,49.14,8743.31,7431.82
+C004,P004,5a9b2166-18b8-42ee-815b-1fabb627ff93,2024-08-31,NVDA,Anderson LLC,Healthcare,Asia,Equity,30.52,14265.54,12125.71
+C004,P004,4fd6bbca-3fed-4548-ad24-c2e7b32a8add,2024-08-31,NVDA,"Atkinson, Preston and Burke",Technology,North America,Equity,60.87,20549.15,17466.77
+C004,P004,3a4b17ad-4baa-490f-b8e3-b1a5d33e4e44,2024-09-30,AMZN,"Garcia, Luna and Johnson",Technology,North America,Equity,34.26,13536.04,11505.64
+C004,P004,297ad326-8014-448c-a6ed-a621f14dc233,2024-09-30,MSFT,Mcfarland PLC,Healthcare,North America,ETF,54.11,7281.13,6188.96
+C004,P004,cf3a338c-f9d8-4544-b23d-4e2a4032968c,2024-09-30,AMZN,"Fox, Hartman and Brown",Healthcare,North America,Equity,27.99,8770.78,7455.16
+C004,P004,8074d731-1118-4d0d-bd12-8effbc814db9,2024-10-31,GOOGL,Davis-Stout,Finance,Europe,Equity,24.96,3459.68,2940.73
+C004,P004,c2f7d577-c9a1-44dc-ad56-be4bcbbc7a0c,2024-10-31,MSFT,"Ward, Wilson and Gomez",Finance,North America,Equity,67.34,27766.82,23601.79
+C004,P004,a5c05c2d-1c8e-49e4-ac25-c674a664c217,2024-10-31,NVDA,"Jones, Richards and Henderson",Finance,North America,Equity,91.79,13113.84,11146.77
+C004,P004,e26f714e-7df2-445b-ac3c-f787ed8591db,2024-11-30,MSFT,Henderson LLC,Finance,Europe,Equity,41.26,18348.79,15596.47
+C004,P004,715dbe1c-8fc1-43fb-b640-5cf7bf6c5666,2024-11-30,AMZN,Gomez LLC,Healthcare,Europe,Equity,12.26,4964.06,4219.45
+C004,P004,e140c1da-cf84-4d5d-b2bc-d58e00049a91,2024-11-30,AMZN,"Lowery, Huynh and Larson",Healthcare,North America,ETF,37.14,9842.29,8365.95
+C004,P004,faf128e3-7ff4-4a66-96d2-723e312dfd9c,2024-12-31,GOOGL,Thompson Group,Technology,Europe,Bond,47.65,9177.21,7800.63
+C004,P004,05723d0f-4f60-47ca-880d-01b9eb5145cf,2024-12-31,NVDA,Mcgee Group,Finance,Europe,Equity,58.89,21073.35,17912.34
+C004,P004,ef352ac1-5c11-4b75-9ebe-4ec24b77d138,2024-12-31,MSFT,Walter Group,Healthcare,Asia,Equity,47.57,12722.38,10814.02
+C005,P005,5a3f0863-9954-4a1e-8b12-6bf9fb2f03d9,2020-01-31,GOOGL,Brown-Gross,Finance,North America,Equity,60.3,15466.16,13146.24
+C005,P005,3db3a1fd-8269-40a5-b0d7-d7620f0e99fa,2020-01-31,NVDA,Brown-Johnson,Technology,Asia,ETF,18.88,3951.8,3359.03
+C005,P005,b740bbd4-7c3d-44f1-8cd3-21e11299d3e4,2020-01-31,AMZN,Macias LLC,Healthcare,North America,Bond,97.42,33962.18,28867.85
+C005,P005,948b86b1-9563-4223-997e-0e6c867736d5,2020-02-29,GOOGL,Cook and Sons,Technology,Asia,Equity,70.45,9034.97,7679.72
+C005,P005,2ba1fd4a-edbc-4ba0-a5a1-117e66242d02,2020-02-29,AAPL,Calhoun-Castro,Technology,Asia,Bond,30.87,4917.51,4179.89
+C005,P005,a4f523ba-673e-4e99-874c-04dc53a54672,2020-02-29,AAPL,"Williams, Larsen and Butler",Healthcare,Europe,Bond,30.98,7008.44,5957.17
+C005,P005,7ff37ee5-a9cb-4542-8d45-f31282661a53,2020-03-31,GOOGL,"Vargas, Hall and Paul",Finance,Europe,Equity,81.24,16432.83,13967.91
+C005,P005,7f338731-6759-4638-845b-f3d9e17f66fa,2020-03-31,AAPL,Richardson-Johnson,Technology,Asia,ETF,62.3,21546.5,18314.53
+C005,P005,2b884c04-52aa-47cd-8e60-ef066b33d714,2020-03-31,AMZN,Hoover and Sons,Technology,Asia,Bond,20.55,9238.49,7852.72
+C005,P005,c5610098-c633-4b93-af99-613f4d2c6d5e,2020-04-30,MSFT,"Hansen, Montoya and Mcmahon",Finance,Europe,Equity,55.78,25271.07,21480.41
+C005,P005,de846310-e8cb-46aa-be61-7553fecbb437,2020-04-30,GOOGL,Moore and Sons,Finance,North America,ETF,88.31,27645.85,23498.98
+C005,P005,66c2c52f-186a-4042-a36c-e5b35178fcf5,2020-04-30,AAPL,Martinez-Montoya,Technology,North America,ETF,62.28,23696.09,20141.68
+C005,P005,1cb494ec-514b-4906-b358-65c32e8b6d30,2020-05-31,AMZN,"Barajas, Kennedy and Tran",Technology,North America,Equity,53.11,24621.96,20928.67
+C005,P005,df0c7211-56c3-46fc-a096-a367777faef3,2020-05-31,NVDA,"Adams, Stewart and Thomas",Healthcare,Asia,Equity,14.94,3916.08,3328.67
+C005,P005,986b6e96-5ded-4cc3-8d37-7f8f6fb36597,2020-05-31,AMZN,"Rosario, Graham and King",Finance,North America,Equity,18.47,5773.05,4907.09
+C005,P005,5d60ceac-f698-4b75-a2b4-4a1ff6dc4674,2020-06-30,GOOGL,Greene PLC,Healthcare,Asia,Bond,71.03,9131.76,7761.99
+C005,P005,b9795895-6eff-4895-b42f-9fd32d0864ad,2020-06-30,MSFT,"Compton, Grant and Scott",Finance,Europe,Bond,62.18,15699.37,13344.46
+C005,P005,fb76bfe9-0eb0-4028-9ea0-c66c5078ab6b,2020-06-30,MSFT,"Johnson, Hull and Owens",Finance,Asia,Equity,98.8,35074.62,29813.43
+C005,P005,c736fa52-8e95-4a1d-be5f-ed2f16eed694,2020-07-31,GOOGL,Monroe-Landry,Finance,Asia,Equity,94.39,22809.74,19388.28
+C005,P005,9379bef3-ca4d-4a6b-94d6-95d8823c288c,2020-07-31,GOOGL,"Schultz, Hughes and Byrd",Technology,North America,Equity,20.38,4604.47,3913.8
+C005,P005,07b0d421-da35-489c-99af-fb919e8a7038,2020-07-31,MSFT,Miller Inc,Technology,North America,Bond,88.01,42992.98,36544.03
+C005,P005,f6d75018-5884-445d-b01d-37fc84628f01,2020-08-31,NVDA,Hall-Nicholson,Technology,Europe,ETF,61.0,15685.54,13332.71
+C005,P005,39e9475a-899f-48c0-846c-7b7c5d700a63,2020-08-31,NVDA,Hall and Sons,Finance,Asia,Equity,20.94,4973.09,4227.12
+C005,P005,799e94d8-45e1-4f4c-bd20-f141d7099a2e,2020-08-31,AAPL,"Dominguez, Mejia and Andrews",Healthcare,Asia,Equity,27.41,12875.13,10943.86
+C005,P005,fa16155b-35cf-4bfc-b3c2-eb5d6ae6e7b5,2020-09-30,NVDA,Martinez-Tran,Healthcare,North America,Equity,97.82,18094.35,15380.2
+C005,P005,f0e966de-49ff-489f-81ea-088d713ead3d,2020-09-30,NVDA,Gonzales LLC,Finance,North America,Equity,45.83,10044.21,8537.58
+C005,P005,f9723752-bd27-4df4-9c36-186dad33a4a6,2020-09-30,NVDA,Mcdaniel-Williams,Finance,Europe,Bond,19.84,5577.61,4740.97
+C005,P005,176fe8f1-101f-4aeb-ad17-5220444fb2cb,2020-10-31,MSFT,"Anderson, Meadows and Montgomery",Finance,North America,ETF,69.98,7225.58,6141.74
+C005,P005,478f0e87-e4ca-4c92-9748-a16eb390d549,2020-10-31,GOOGL,Higgins-Maynard,Healthcare,Asia,ETF,10.12,4109.27,3492.88
+C005,P005,f0de1cfe-8a47-46ab-8fbb-ffce56f86258,2020-10-31,GOOGL,Liu-Green,Finance,Asia,Bond,31.3,12682.57,10780.19
+C005,P005,6a7c8a9d-8720-4c79-8ba5-0d9a14fdbebf,2020-11-30,MSFT,Bullock Ltd,Technology,Asia,ETF,77.34,12084.98,10272.23
+C005,P005,e1a11d45-b2d3-465e-bcc5-36e531023af4,2020-11-30,AAPL,"Meyers, Ferguson and Foster",Finance,Europe,ETF,83.62,35927.35,30538.25
+C005,P005,89e73eb3-15e8-4045-8857-8abdcdcf6085,2020-11-30,MSFT,Vaughn Group,Healthcare,North America,Bond,27.52,11650.3,9902.75
+C005,P005,f3aa0e9b-d1e3-45e5-adc2-d5d4fb5a7bec,2020-12-31,MSFT,Grant-Gonzalez,Technology,Europe,Equity,12.42,1447.06,1230.0
+C005,P005,6fb41a8c-5c3c-458a-9904-0118e1fc1a02,2020-12-31,MSFT,Robinson-Chan,Healthcare,North America,ETF,88.75,42951.72,36508.96
+C005,P005,264ee9fa-3b3d-40b8-b9d8-1c61ff8eca56,2020-12-31,MSFT,Aguirre-White,Finance,Europe,Equity,85.62,14254.03,12115.93
+C005,P005,7aa946a3-9666-427a-885b-49e52a71e15e,2021-01-31,AAPL,"Gonzalez, Barron and Ferguson",Healthcare,Europe,ETF,55.18,17261.22,14672.04
+C005,P005,b1b9a46b-5acf-4d3b-88e0-61e24adb3220,2021-01-31,GOOGL,"Francis, Thompson and Nichols",Finance,North America,Equity,41.56,15197.39,12917.78
+C005,P005,db5bb332-1120-46e3-b790-3e966c34ec1d,2021-01-31,AMZN,Meyer-Jones,Technology,Europe,Equity,32.91,5755.89,4892.51
+C005,P005,03a65006-769c-457a-bb61-31c8e71e82a6,2021-02-28,AMZN,Cunningham Group,Finance,Asia,ETF,73.07,20753.01,17640.06
+C005,P005,99afaaa1-0087-4c29-b6ea-a24a8747a5bc,2021-02-28,AMZN,"Bright, Harding and Ward",Healthcare,Europe,Bond,33.69,9591.76,8152.99
+C005,P005,7717f4eb-5fdb-48e5-8e44-75f318846651,2021-02-28,NVDA,Hunt-Romero,Healthcare,Asia,ETF,11.1,3703.44,3147.93
+C005,P005,69994c38-ce3d-4522-aee3-090a25216e10,2021-03-31,GOOGL,Nguyen Inc,Finance,North America,Equity,36.26,13432.47,11417.6
+C005,P005,c7eb2a34-cbd0-4216-85d8-b4dc1d655ade,2021-03-31,NVDA,Walter Group,Healthcare,Europe,Bond,86.68,10909.74,9273.28
+C005,P005,382ca1d1-30bb-4b1f-ba6d-b20719875846,2021-03-31,MSFT,Larson Inc,Healthcare,Asia,Bond,13.18,2884.39,2451.73
+C005,P005,98df3dfa-cc80-4407-80e9-9afe385c6904,2021-04-30,GOOGL,Chavez Group,Healthcare,North America,Equity,97.4,45837.45,38961.83
+C005,P005,1117156f-115e-4f8d-ad3f-8e2e766db798,2021-04-30,MSFT,"Yang, Johnson and Mendoza",Technology,North America,Equity,26.42,5968.66,5073.36
+C005,P005,e592a639-df87-4184-bc44-6c56f98c3783,2021-04-30,AMZN,Henry-Lewis,Healthcare,Europe,ETF,29.58,11850.23,10072.7
+C005,P005,2f368e70-4e75-4ef6-9c43-fa1a9f5c6b44,2021-05-31,MSFT,Bell Inc,Healthcare,Asia,Bond,77.33,26525.25,22546.46
+C005,P005,951bfbc7-b37b-4eb2-a236-2eaddfaf6c01,2021-05-31,NVDA,Mora-Parker,Technology,North America,ETF,79.49,27010.03,22958.52
+C005,P005,63f836a0-47f4-427c-879b-886b437adf59,2021-05-31,NVDA,Brooks-Pearson,Technology,Europe,Bond,54.09,13183.83,11206.26
+C005,P005,085cef9d-a6cd-46a0-a7f5-5143f7be7c93,2021-06-30,AMZN,Frazier Group,Finance,North America,ETF,90.62,45079.91,38317.92
+C005,P005,0b964513-c589-4b66-981e-bcafb86011bc,2021-06-30,MSFT,"Grant, Nelson and Singh",Technology,North America,ETF,42.97,14803.73,12583.17
+C005,P005,a5384901-cb05-4896-b633-bdb038f1a32c,2021-06-30,GOOGL,Zuniga-Franklin,Healthcare,Asia,Equity,60.98,29648.93,25201.59
+C005,P005,f32fa887-3890-4f74-9b5b-1e8d7754ba5f,2021-07-31,AMZN,Hampton LLC,Finance,Europe,Equity,47.05,20261.69,17222.44
+C005,P005,373f0c68-067e-4ea8-8041-fd304090b617,2021-07-31,MSFT,Montgomery and Sons,Healthcare,Europe,Equity,55.43,11738.2,9977.47
+C005,P005,70f6a4e5-7d0d-41c5-823d-83505aa3e7f2,2021-07-31,NVDA,Foley Ltd,Technology,Europe,Equity,77.33,16410.31,13948.77
+C005,P005,1373d06c-493d-4623-8bf5-7fb541efe194,2021-08-31,NVDA,"Mendoza, Baker and Smith",Finance,Europe,Bond,51.25,23945.06,20353.3
+C005,P005,8aa37513-6db1-4164-9258-7940bef6c2b5,2021-08-31,AAPL,"Andersen, Nelson and Gates",Technology,North America,Equity,98.16,41183.32,35005.82
+C005,P005,d29bc87e-965f-429f-9003-445e0a20b67e,2021-08-31,MSFT,"Miller, Hatfield and Little",Healthcare,Asia,Equity,46.26,7727.6,6568.46
+C005,P005,20af05e4-2be6-407e-81ca-0005ef517681,2021-09-30,AMZN,"Duncan, Martin and Mccoy",Healthcare,Europe,ETF,46.45,5840.1,4964.08
+C005,P005,cfeb88a4-3cf7-44a6-b5ba-fff59d57c945,2021-09-30,AMZN,Brown LLC,Finance,Europe,ETF,69.97,7034.28,5979.14
+C005,P005,e747445d-ac5b-43f9-9d1f-f5662e1e329b,2021-09-30,NVDA,Klein Inc,Healthcare,Asia,ETF,49.48,9956.26,8462.82
+C005,P005,a7af742a-c6f7-4b68-917d-fef010228bba,2021-10-31,NVDA,"Jensen, Walker and Esparza",Healthcare,Europe,ETF,82.67,24913.84,21176.76
+C005,P005,5e030760-8337-4bf4-8019-cc906d85c9da,2021-10-31,AAPL,"Henderson, Ramos and Fitzgerald",Technology,Europe,Equity,55.02,10990.44,9341.88
+C005,P005,1cfe2bd3-2817-46ed-8489-58d472b0da3b,2021-10-31,MSFT,Johnson-Cole,Technology,Asia,Equity,84.87,15919.82,13531.84
+C005,P005,b25db5fe-e666-4698-b9ab-374e8a3006de,2021-11-30,NVDA,"Brown, Lam and Spencer",Healthcare,North America,Bond,20.79,2327.3,1978.21
+C005,P005,2792fd1d-7f57-4d20-8efc-93cf7458fd31,2021-11-30,NVDA,"Gregory, Kelley and Craig",Healthcare,North America,Equity,50.04,10419.47,8856.55
+C005,P005,5e36825a-2896-4465-9395-08d6efa83ed8,2021-11-30,AAPL,Cox PLC,Finance,North America,Bond,21.54,9509.27,8082.88
+C005,P005,5ed52032-c23c-4ded-9a31-91fc12e0a7b5,2021-12-31,NVDA,"Clark, Ross and Watson",Finance,North America,Bond,24.07,6746.53,5734.55
+C005,P005,5b18865a-5418-4a68-a8b7-aea29e3b6f52,2021-12-31,AAPL,Sawyer-Stevens,Technology,Asia,Bond,92.26,34128.64,29009.34
+C005,P005,1cdd2d4b-2e1b-494e-ae3c-edef16e2591a,2021-12-31,MSFT,Mcneil-Thompson,Technology,Asia,Equity,50.56,17090.06,14526.55
+C005,P005,9daed1dc-7598-4280-bddf-8b23593650a9,2022-01-31,NVDA,Ruiz-Baker,Finance,Asia,Bond,61.44,20077.0,17065.45
+C005,P005,f6b8cb6c-b56a-49ac-9305-b576b0569a54,2022-01-31,NVDA,"Robertson, Fuentes and Young",Finance,Europe,ETF,50.26,7852.29,6674.45
+C005,P005,54da4506-31d5-4515-82c7-30048df00797,2022-01-31,GOOGL,Walker-Ramirez,Finance,Europe,Bond,46.37,8797.01,7477.46
+C005,P005,ba038fe7-8aa1-4da6-bc34-22b145059a03,2022-02-28,NVDA,Sanchez and Sons,Technology,Asia,Equity,91.54,29507.88,25081.7
+C005,P005,dca06572-2a23-44d7-885d-abf4b12cb4a1,2022-02-28,AAPL,"Riggs, Allen and Walker",Finance,Asia,ETF,53.3,12605.07,10714.31
+C005,P005,663ec32f-4e17-4831-84b1-47ff0a505f14,2022-02-28,NVDA,Howard-Hanson,Finance,Asia,Equity,15.98,2254.26,1916.12
+C005,P005,f2ced3f0-ce02-4f13-b4b7-cd06a1d36b8c,2022-03-31,AAPL,"Gibson, Brown and Collins",Healthcare,Europe,ETF,98.67,34157.0,29033.45
+C005,P005,ac605bcc-aea5-4db9-b2aa-13fbcd918a28,2022-03-31,GOOGL,Pennington Inc,Technology,Europe,Equity,29.44,5193.54,4414.51
+C005,P005,0c4f41a2-4d6c-4a3c-bf08-e41e3333b026,2022-03-31,NVDA,Nicholson LLC,Healthcare,Europe,ETF,31.53,12640.13,10744.11
+C005,P005,0c20a3d2-6bd8-43a1-906b-1b5c2f76418a,2022-04-30,NVDA,Henderson-Zhang,Technology,Asia,Equity,34.31,16246.0,13809.1
+C005,P005,bca85218-27c0-46e7-aeac-4ba238731c63,2022-04-30,NVDA,Martinez LLC,Finance,North America,Bond,52.73,14792.82,12573.89
+C005,P005,3da847e6-cbcf-414d-a5bc-bce5ee2e7795,2022-04-30,AAPL,Lee Group,Technology,Asia,ETF,20.88,6821.34,5798.14
+C005,P005,0ae6a2ad-9ebc-43b3-9c50-f43bb42885ba,2022-05-31,AAPL,Kim-Lane,Technology,Europe,ETF,96.73,43225.34,36741.54
+C005,P005,b970fe73-762c-4214-836a-71c6a39961eb,2022-05-31,AMZN,Marquez-Smith,Technology,Asia,Bond,55.76,18614.3,15822.16
+C005,P005,ead678fd-d7e8-4067-97dd-b90e3b817086,2022-05-31,AMZN,Rogers Ltd,Finance,North America,Equity,20.46,9450.23,8032.69
+C005,P005,07907cea-febb-4288-95b7-b83b37302115,2022-06-30,MSFT,"Powers, Schwartz and Armstrong",Finance,Europe,Bond,90.94,35279.7,29987.75
+C005,P005,5ce8a306-9602-4fa4-82fe-1ca0be842cd3,2022-06-30,AAPL,Blevins and Sons,Healthcare,Asia,ETF,24.72,3565.54,3030.71
+C005,P005,b1679a53-41b6-4962-b559-1ff7777dfd46,2022-06-30,AMZN,Taylor Group,Technology,Asia,Equity,89.52,13496.17,11471.75
+C005,P005,cf4fecb5-9487-4e7e-a98e-c2ad77203f57,2022-07-31,NVDA,Lynch-Flores,Finance,North America,ETF,33.74,12695.89,10791.5
+C005,P005,f75a6981-7300-4d27-a0ca-bd480fc01708,2022-07-31,AMZN,"Miller, Cortez and Sosa",Finance,Asia,Bond,52.56,17569.64,14934.2
+C005,P005,13fb8ee7-4bc5-4986-bc0c-003f08812025,2022-07-31,AMZN,Clark-Perez,Finance,North America,ETF,25.36,8596.55,7307.07
+C005,P005,9d217da7-996a-4371-a9a8-dc96b4fc777c,2022-08-31,AMZN,"Bridges, Little and Nixon",Healthcare,Asia,ETF,42.83,5882.0,4999.7
+C005,P005,d6fd5fa8-eed3-4f0a-86eb-626e4e672b16,2022-08-31,AAPL,Christian LLC,Healthcare,North America,ETF,53.11,12635.79,10740.42
+C005,P005,8cf82ba4-5ee2-4534-bcd3-74368e6e909b,2022-08-31,MSFT,Lee-Martinez,Healthcare,Europe,Equity,81.32,10994.88,9345.65
+C005,P005,c61e1368-b5aa-454b-a1f7-97d98ae9aff3,2022-09-30,MSFT,"Nichols, Martinez and Welch",Healthcare,Europe,Bond,45.13,5703.85,4848.27
+C005,P005,63f51874-3bc4-4933-b706-b15b89683d3c,2022-09-30,AMZN,"Montgomery, Williams and Singh",Technology,Asia,ETF,72.75,25571.2,21735.52
+C005,P005,1267fdb8-95e4-4754-ba4c-10ed8e1f7b6c,2022-09-30,GOOGL,"Wilson, Davis and Pugh",Finance,Asia,Bond,40.86,5337.96,4537.26
+C005,P005,abc933a4-0f05-4637-9ec7-be8ea31839d2,2022-10-31,AAPL,Simpson-Farrell,Technology,North America,Equity,29.37,12588.51,10700.24
+C005,P005,ecc1bf9d-0418-4cc0-8dc3-644974454925,2022-10-31,AAPL,Hanson-Christensen,Healthcare,Asia,ETF,78.15,9512.37,8085.52
+C005,P005,62c66603-9009-4f7a-96e8-ce015df7ebd8,2022-10-31,AMZN,"Hernandez, Vargas and Ortiz",Healthcare,Asia,Equity,28.05,12026.51,10222.54
+C005,P005,f11dd9b9-176f-44fe-8cdd-4b5d16f87fdd,2022-11-30,AMZN,"Wood, Jackson and Aguilar",Healthcare,Europe,Bond,68.41,15439.61,13123.67
+C005,P005,ee6a80da-3e0f-4bcc-a0ac-2eb9a7180f8b,2022-11-30,AMZN,Miller Ltd,Finance,Europe,Bond,17.37,2861.58,2432.34
+C005,P005,78be2e2b-172c-4cce-951c-af99aa3ffb2f,2022-11-30,AMZN,Watkins Ltd,Healthcare,North America,Equity,10.27,2458.35,2089.6
+C005,P005,21b22837-62bb-4e32-bcf3-a4d30689e675,2022-12-31,MSFT,Hernandez-Valencia,Healthcare,North America,Equity,24.25,11056.06,9397.65
+C005,P005,862d60e0-795e-4308-99c7-6947ca435a46,2022-12-31,NVDA,Scott-Walker,Finance,Asia,Bond,11.59,4888.98,4155.63
+C005,P005,458c3868-ffd3-4e77-9aa6-ae432e898c80,2022-12-31,GOOGL,Skinner Ltd,Technology,Europe,Bond,18.08,8304.13,7058.51
+C005,P005,68281a95-5901-44a1-99c6-75991fe5227a,2023-01-31,GOOGL,Forbes-Cunningham,Healthcare,Europe,Bond,73.56,11485.43,9762.61
+C005,P005,053c3520-cd9b-4d14-88fb-c24988592cd3,2023-01-31,NVDA,Robinson-Warren,Healthcare,North America,ETF,15.93,6709.23,5702.84
+C005,P005,0dbd1545-0e83-4ef6-ba63-3d1f22c57832,2023-01-31,AMZN,Neal Inc,Finance,Asia,ETF,85.34,25408.95,21597.6
+C005,P005,0b851b3d-0647-4264-9662-db5a8cb16816,2023-02-28,AAPL,Simpson Inc,Technology,North America,ETF,28.23,8619.35,7326.45
+C005,P005,06b5cf2a-ed7f-49f2-a17f-67bda2b56827,2023-02-28,AAPL,"Johnston, Barker and Weeks",Technology,North America,Equity,14.36,3395.63,2886.28
+C005,P005,b82b0cff-5118-4832-bf29-5aba98632266,2023-02-28,MSFT,Phillips-Gonzalez,Healthcare,Asia,ETF,12.23,3691.68,3137.93
+C005,P005,c8f20bf8-4a5a-407a-9342-4fe79f16780b,2023-03-31,AMZN,Snyder-Wood,Technology,North America,Equity,36.56,17842.51,15166.14
+C005,P005,44eaa658-76ee-4d2b-93f2-d8e0dd18ece1,2023-03-31,AMZN,Velazquez-Barr,Healthcare,Asia,Equity,72.54,19577.91,16641.22
+C005,P005,44202b80-2836-465a-b0a0-f8fb4d36c18d,2023-03-31,NVDA,Torres Inc,Healthcare,Europe,Equity,82.03,23808.06,20236.85
+C005,P005,5c7c851c-27c6-4255-8cbc-efc761bc4f0f,2023-04-30,MSFT,Hobbs-Contreras,Healthcare,Asia,Equity,92.71,38015.63,32313.28
+C005,P005,37ac5596-5252-4afb-b728-9811cb6d4714,2023-04-30,GOOGL,Baker-Mack,Technology,Asia,Equity,36.34,9940.63,8449.54
+C005,P005,ac9c2bdf-0481-43a7-be91-3d1f8aa22776,2023-04-30,NVDA,Harris-Gonzalez,Technology,North America,Bond,91.8,11786.97,10018.93
+C005,P005,281ff768-e0b2-47a8-b3d5-ed9287bd0703,2023-05-31,AAPL,"Woods, Carney and Cross",Healthcare,Europe,ETF,29.82,7061.81,6002.54
+C005,P005,30d8da3b-7854-475c-bbd7-74a67504fa22,2023-05-31,MSFT,Miller Ltd,Healthcare,Asia,Equity,62.65,21029.21,17874.82
+C005,P005,a055239f-4f5e-400d-a839-f95cded435a1,2023-05-31,AMZN,Grant and Sons,Technology,Europe,Equity,94.07,43629.6,37085.16
+C005,P005,49c4eb9a-d6da-4e2c-97c7-95b44e406d8e,2023-06-30,AMZN,Schultz and Sons,Finance,Europe,ETF,45.29,21624.02,18380.42
+C005,P005,752cf2da-c3fe-435c-b8b7-a5ba1a346c3b,2023-06-30,MSFT,Ortiz-Jones,Technology,Europe,Equity,92.28,10882.08,9249.77
+C005,P005,f961b59d-f925-404e-b860-e851a0518a5d,2023-06-30,AAPL,Lee-Pennington,Technology,North America,Equity,89.41,36126.54,30707.56
+C005,P005,763f3265-3bce-48a0-a1da-b497e57f2681,2023-07-31,AAPL,Adams-Matthews,Healthcare,North America,ETF,49.77,24347.92,20695.73
+C005,P005,6bbbef9a-cf61-4423-a264-1b945d8dd931,2023-07-31,NVDA,"Long, Padilla and Durham",Healthcare,Asia,ETF,50.25,21869.28,18588.89
+C005,P005,c9c1878d-4e94-4a0b-b582-8e39f0e96e53,2023-07-31,NVDA,"Smith, Zavala and Taylor",Technology,Europe,ETF,50.39,9553.54,8120.51
+C005,P005,24a6afc2-0ade-4f47-97da-08529370ee59,2023-08-31,AAPL,Alexander-Brown,Healthcare,North America,Bond,17.26,5122.8,4354.38
+C005,P005,c721f9de-3430-47ee-a98a-5e62ddd48aba,2023-08-31,NVDA,Wood Inc,Technology,North America,Equity,51.99,22580.98,19193.83
+C005,P005,773e7bf7-ef74-4de0-9b56-170bc694f10d,2023-08-31,AMZN,Lewis Inc,Finance,Asia,ETF,37.62,18180.76,15453.65
+C005,P005,48f648cd-05a6-4ab2-917d-b9e00c4fabc6,2023-09-30,MSFT,"Jones, Davis and Smith",Finance,North America,Equity,83.3,24823.73,21100.17
+C005,P005,59d360b8-b4a6-4004-9483-3b88ed13e227,2023-09-30,AMZN,Harding-Ballard,Healthcare,North America,Equity,46.54,18811.48,15989.76
+C005,P005,fab4276c-40ab-4ad9-9c01-f81be4e0902b,2023-09-30,AMZN,Crawford-Phillips,Finance,Europe,Bond,47.15,6579.24,5592.36
+C005,P005,2dc56b13-cb82-4c83-af24-384b788050bc,2023-10-31,AMZN,Snyder and Sons,Finance,Europe,Bond,89.27,33702.27,28646.93
+C005,P005,e1831769-1dec-4180-b20d-a64b1a007430,2023-10-31,GOOGL,"Davis, Crane and Moreno",Finance,North America,ETF,74.13,36004.59,30603.9
+C005,P005,7e633122-aecc-4100-9a2e-a10abb40ef64,2023-10-31,NVDA,Norris-Davidson,Technology,Europe,ETF,31.84,6145.73,5223.87
+C005,P005,d2727367-0a01-4055-9bba-6a7c8d2d5c78,2023-11-30,MSFT,"Johns, Fletcher and Nichols",Healthcare,Asia,Equity,36.95,7680.19,6528.16
+C005,P005,bd2e5e14-4ad0-402f-8832-71c19bb89976,2023-11-30,AMZN,Sullivan-Ware,Healthcare,Europe,Bond,26.02,9190.18,7811.66
+C005,P005,113130e1-8511-42f0-9931-3cc20c99b25d,2023-11-30,AAPL,Taylor-Frazier,Finance,Europe,Bond,20.77,5788.5,4920.23
+C005,P005,6112ee81-a221-4590-bef1-f976391fc9b1,2023-12-31,GOOGL,Barrera-Norris,Finance,North America,Equity,61.67,28124.51,23905.83
+C005,P005,47246094-4a71-41eb-b1bd-6aaaab88c607,2023-12-31,AAPL,Wilson Group,Healthcare,Europe,Bond,60.66,19586.69,16648.68
+C005,P005,900b51b1-96c8-4ac1-9e4d-0573c047332f,2023-12-31,AMZN,Woods and Sons,Healthcare,North America,Equity,25.26,7066.63,6006.63
+C005,P005,40025741-cb25-464f-bc37-84a1a2617c4f,2024-01-31,AMZN,Webb Ltd,Technology,Europe,ETF,18.56,4333.48,3683.46
+C005,P005,78a5f0c3-57b4-4ba7-af73-ad84cd2b422e,2024-01-31,NVDA,Carpenter-Tyler,Finance,Asia,ETF,69.61,34350.05,29197.54
+C005,P005,59166108-512b-41c3-b550-62223901abda,2024-01-31,GOOGL,Johnson-Stout,Finance,North America,Bond,35.84,4212.34,3580.49
+C005,P005,d1d63bef-a2ba-4759-8806-1eb73d44c502,2024-02-29,AMZN,Pitts-Hernandez,Technology,Europe,Bond,11.43,5232.66,4447.76
+C005,P005,bc915145-5c15-4b6d-a22e-595297c1bc0f,2024-02-29,NVDA,Moon-Becker,Finance,Europe,Equity,85.1,15702.92,13347.48
+C005,P005,ee9d6c71-6798-4b1f-acc1-5f72cd0622a8,2024-02-29,AMZN,Doyle-Moss,Finance,North America,Bond,46.59,16608.42,14117.16
+C005,P005,4b69fb40-5326-493e-83f4-2d96d32c186f,2024-03-31,AAPL,"Clark, Hughes and Edwards",Finance,Europe,Equity,77.78,20984.48,17836.81
+C005,P005,76e1fbc2-80ae-45b5-aa98-87b04a112afd,2024-03-31,AMZN,"Smith, Berry and Salinas",Finance,North America,Equity,90.11,41307.33,35111.23
+C005,P005,6ba649ab-1117-402f-848c-3a2354f0d5bc,2024-03-31,MSFT,Vargas-Perez,Healthcare,Asia,ETF,77.82,18819.71,15996.75
+C005,P005,e9572c26-926f-4a87-bd03-2a7b2b5da1e6,2024-04-30,GOOGL,Scott Group,Healthcare,Asia,Equity,65.58,14646.63,12449.63
+C005,P005,4a3e3fdc-adce-4e35-b958-e2999e767c40,2024-04-30,AAPL,"Young, Bell and Brooks",Technology,North America,ETF,57.84,20137.21,17116.63
+C005,P005,b8d0c337-7661-4d61-9bcc-4761415d30b9,2024-04-30,AMZN,"White, Schultz and Warren",Technology,Europe,ETF,94.71,29667.52,25217.39
+C005,P005,43e114e9-abb6-405b-b5b1-470e8b1d4c62,2024-05-31,MSFT,"Rivera, Taylor and Oconnor",Technology,North America,Bond,14.12,6337.71,5387.05
+C005,P005,b2a5564e-470f-4864-b0dc-a7974c2f9a1d,2024-05-31,GOOGL,"Tucker, Gill and Rodriguez",Technology,Europe,Bond,59.59,17815.51,15143.18
+C005,P005,cf923f7c-b0e1-4966-9443-0d0fe17fc138,2024-05-31,GOOGL,Stephens and Sons,Healthcare,North America,ETF,52.4,20407.56,17346.42
+C005,P005,c7fc436d-b4cd-43a7-94fc-92efbda24e05,2024-06-30,AMZN,Lopez-Rogers,Finance,North America,ETF,52.08,15189.19,12910.81
+C005,P005,2ec43b57-1c58-44e2-82fa-51e8022592d4,2024-06-30,NVDA,Hill-Hayes,Healthcare,North America,ETF,30.75,3523.33,2994.83
+C005,P005,576ad118-e601-4792-bbf6-26a6b734eb33,2024-06-30,AAPL,"Merritt, Spencer and Gonzales",Finance,Asia,ETF,92.85,13243.99,11257.39
+C005,P005,16cd0ee1-0547-4c94-b387-5c152e7ea9b9,2024-07-31,NVDA,"Kirby, Torres and Wall",Technology,North America,Equity,40.38,9545.59,8113.75
+C005,P005,0bdce4e4-699b-45c3-95a2-56c363427926,2024-07-31,NVDA,Lewis-Miller,Technology,Europe,ETF,33.96,5202.95,4422.5
+C005,P005,5de4ee3d-db6f-4a5f-910e-5d84d0147f13,2024-07-31,MSFT,Perez-Anderson,Technology,North America,ETF,91.25,21041.28,17885.09
+C005,P005,23876bdb-b562-4cce-9564-e9ac383b094f,2024-08-31,AAPL,Gross Inc,Healthcare,Asia,Equity,70.94,8710.55,7403.97
+C005,P005,ae04f8e9-2b75-4155-9f29-05b20ecfd39e,2024-08-31,AAPL,Moore-King,Healthcare,Europe,Bond,84.85,18567.43,15782.32
+C005,P005,47ab84ae-466b-4058-9ff5-a35016e6f4f7,2024-08-31,AAPL,Marshall-Howard,Finance,Europe,ETF,89.97,26093.57,22179.53
+C005,P005,03b492c0-5425-4f55-bd6f-3b148a3dd21b,2024-09-30,AMZN,Garcia-Lang,Finance,Europe,Bond,65.3,20820.96,17697.81
+C005,P005,1949f268-f31b-42f0-9aa8-d58b731d88c7,2024-09-30,GOOGL,"Young, Vasquez and Mcdonald",Healthcare,North America,ETF,56.1,23236.87,19751.34
+C005,P005,bc55ca4f-a2d6-4140-b3d5-db7fafb527b7,2024-09-30,NVDA,"Burke, Weaver and Acosta",Finance,North America,Bond,65.69,29997.51,25497.88
+C005,P005,773d3fda-5bdb-492a-a198-4b8c7d6f2391,2024-10-31,GOOGL,"Cook, Sweeney and Howe",Finance,North America,ETF,79.02,11994.18,10195.05
+C005,P005,c6224ff7-4099-40e5-a826-916a5c1fba69,2024-10-31,AAPL,"Webster, Berger and Moreno",Healthcare,North America,Equity,94.21,41906.5,35620.53
+C005,P005,fb5dbc5c-384d-4e4b-938b-5738904394d2,2024-10-31,NVDA,Carr and Sons,Healthcare,Europe,ETF,34.26,13608.39,11567.14
+C005,P005,f8fd6589-49ba-4294-bfff-e132bd3aecb6,2024-11-30,AMZN,Hall Ltd,Finance,Europe,Equity,44.14,12391.65,10532.91
+C005,P005,86ff619e-7c77-45df-90e2-6b65e0da9f9d,2024-11-30,MSFT,Brown Group,Finance,North America,Bond,22.63,9777.78,8311.11
+C005,P005,c55bd646-0bf4-4309-99b4-cd1278656fe3,2024-11-30,MSFT,"Hardy, Thompson and Diaz",Healthcare,North America,ETF,23.68,11271.91,9581.12
+C005,P005,061a03fd-5c64-4b94-a478-26f628cd4e71,2024-12-31,AMZN,"Wright, Paul and Cooke",Finance,Asia,ETF,40.94,7173.59,6097.56
+C005,P005,1c4ebe7c-ee84-429e-bc01-a7d41f7a7c9a,2024-12-31,NVDA,"Perry, Parks and Brown",Healthcare,Europe,ETF,98.1,21665.7,18415.84
+C005,P005,e6f34ebf-3a93-4311-9527-1886efca720a,2024-12-31,AMZN,Roberts-Mckinney,Technology,Asia,ETF,97.9,37295.73,31701.37

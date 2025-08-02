@@ -1,0 +1,6 @@
+CLIENT_ID,CLIENT_NAME,RISK_PROFILE,TIME_HORIZON,LIQUIDITY_NEEDS
+C001,Blackstone Wealth,High,Long,Low
+C002,Oakridge Capital,Moderate,Medium,Medium
+C003,Summit Institutional,Low,Long,Low
+C004,Beacon Financial,High,Short,High
+C005,Horizon Wealth Partners,Moderate,Long,Medium
